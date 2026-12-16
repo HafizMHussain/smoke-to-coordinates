@@ -1,0 +1,2 @@
+Prediction Folder,Model Name,Confidence Threshold,Precision,Recall,F1 Score,TP,FP,FN
+test:chile,y8s_640_e100_b32,0.13,0.8378378378378378,0.5636363636363636,0.6739130434782609,31,6,24

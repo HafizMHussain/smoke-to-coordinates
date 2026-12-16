@@ -1,0 +1,2 @@
+# The patch must keep the upstream files' line endings byte for byte.
+*.patch -text

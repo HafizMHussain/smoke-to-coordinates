@@ -1,0 +1,3 @@
+fire_id,t_first,sites,splits,n_rays,cams,n_cams_calibrated,inc_name,err_uncal_km,err_cal_km,lat_unc,lon_unc,lat_cal,lon_cal,inc_lat,inc_lon
+0,2019-09-24T21:58:28,bl2;sm,test,14,bl2|180.0;sm|0.0,1,DEHESA,8.979,9.27,32.721075,-116.91888,32.713216,-116.912931,32.77877,-116.8517
+1,2019-09-24T22:04:27,sm;wc,test,10,sm|0.0;wc|180.0,1,DEHESA 11,8.538,5.855,32.863847,-116.818254,32.838725,-116.791685,32.787656,-116.806941

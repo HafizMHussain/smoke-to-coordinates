@@ -1,0 +1,351 @@
+method,rank,key,src,name,lat,lon,z_obs
+greedy_seen,1,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+greedy_seen,2,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+greedy_seen,3,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+greedy_seen,4,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+greedy_seen,5,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+greedy_seen,6,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+greedy_seen,7,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253,943.0
+greedy_seen,8,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+greedy_seen,9,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+greedy_seen,10,"32.5960,-116.9821,10:360",summit,summit 197 m,32.59604,-116.98208,206.8
+greedy_seen,11,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+greedy_seen,12,"33.1091,-117.1558,10:360",summit,summit 522 m,33.10913,-117.1558,531.8
+greedy_seen,13,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+greedy_seen,14,"32.8128,-117.0322,10:360",summit,summit 478 m,32.81276,-117.0322,487.8
+greedy_seen,15,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892,1091.5
+greedy_seen,16,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+greedy_seen,17,"33.6298,-116.8480,10:360",tower:HPWREN,Red Mountain - Riverside County,33.62978,-116.848,1422.0
+greedy_seen,18,"32.7385,-116.7163,10:360",summit,summit 1158 m,32.73853,-116.71635,1168.0
+greedy_seen,19,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+greedy_seen,20,"32.9710,-116.9560,10:360",summit,summit 808 m,32.97097,-116.95599,818.2
+greedy_seen,21,"33.1893,-116.7411,10:360",summit,summit 1362 m,33.18931,-116.74107,1371.8
+greedy_seen,22,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672,1636.7
+greedy_seen,23,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+greedy_seen,24,"32.8919,-116.4204,10:360",summit,summit 1906 m,32.89186,-116.4204,1915.8
+greedy_seen,25,"33.3947,-116.6058,10:360",summit,summit 1875 m,33.39466,-116.6058,1885.3
+greedy_seen,26,"32.8317,-116.1341,10:360",summit,summit 558 m,32.83172,-116.13407,568.2
+greedy_seen,27,"32.6838,-116.4801,10:360",summit,summit 1198 m,32.68381,-116.48014,1208.3
+greedy_seen,28,"33.3665,-117.4998,10:360",summit,summit 516 m,33.36649,-117.49981,525.6
+greedy_seen,29,"33.3139,-116.4966,10:360",summit,summit 1710 m,33.31393,-116.49662,1719.7
+greedy_seen,30,"32.7938,-116.3627,10:360",summit,summit 1769 m,32.7938,-116.36272,1779.4
+greedy_seen,31,"33.4971,-117.4682,10:360",summit,summit 699 m,33.49706,-117.46822,709.4
+greedy_seen,32,"33.2700,-116.9079,10:360",summit,summit 976 m,33.27004,-116.90792,986.3
+greedy_seen,33,"33.3085,-116.8454,10:360",summit,summit 1736 m,33.30851,-116.84544,1746.0
+greedy_seen,34,"33.0165,-116.7630,10:360",summit,summit 948 m,33.01648,-116.76304,957.8
+greedy_seen,35,"33.4963,-117.3449,10:360",tower:HPWREN,"Redondo Mesa, Murrieta - Riverside County",33.49631,-117.34486,884.0
+greedy_seen,36,"33.1687,-116.1677,10:360",summit,summit 358 m,33.16873,-116.16772,367.7
+greedy_seen,37,"32.6128,-116.3881,10:360",summit,summit 1129 m,32.61283,-116.38813,1139.5
+greedy_seen,38,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+greedy_seen,39,"32.8436,-116.5742,10:360",summit,summit 1479 m,32.84364,-116.57421,1489.3
+greedy_seen,40,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+greedy_seen,41,"33.1579,-116.9526,10:360",summit,summit 689 m,33.15789,-116.95255,698.5
+greedy_seen,42,"33.0533,-116.9889,10:360",summit,summit 636 m,33.05332,-116.98895,646.1
+greedy_seen,43,"33.4087,-117.5499,10:360",summit,summit 279 m,33.40875,-117.54993,288.8
+greedy_seen,44,"33.1850,-116.5543,10:360",summit,summit 1414 m,33.18498,-116.5543,1424.5
+greedy_seen,45,"33.1649,-116.6202,10:360",summit,summit 1739 m,33.16493,-116.62022,1748.6
+greedy_seen,46,"32.7970,-116.5323,10:360",summit,summit 1477 m,32.79705,-116.53233,1486.7
+greedy_seen,47,"33.1774,-116.4334,10:360",summit,summit 1392 m,33.1774,-116.43345,1402.3
+greedy_seen,48,"32.8393,-116.4005,10:360",summit,summit 1937 m,32.83931,-116.40049,1946.7
+greedy_seen,49,"32.6448,-116.7177,10:360",summit,summit 1002 m,32.6448,-116.71772,1011.5
+greedy_seen,50,"33.2469,-117.0789,23:360",tower:HPWREN,Sierra Rojo,33.2469,-117.07891,577.2
+greedy_seen,51,"33.3416,-116.6161,10:360",summit,summit 1727 m,33.34156,-116.6161,1737.1
+greedy_seen,52,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+greedy_seen,53,"33.3432,-116.3291,10:360",summit,summit 971 m,33.34319,-116.32908,980.6
+greedy_seen,54,"33.2576,-116.2336,10:360",summit,summit 390 m,33.25758,-116.23363,399.8
+greedy_seen,55,"33.1606,-117.0041,10:360",summit,summit 631 m,33.1606,-117.00405,640.7
+greedy_seen,56,"33.1205,-116.4664,10:360",summit,summit 1193 m,33.12051,-116.46641,1202.8
+greedy_seen,57,"33.1026,-116.2776,10:360",summit,summit 1112 m,33.10263,-116.27758,1122.4
+greedy_seen,58,"33.0279,-117.0995,10:360",summit,summit 362 m,33.02786,-117.09949,371.6
+greedy_seen,59,"33.0067,-116.5859,10:360",summit,summit 1825 m,33.00673,-116.58588,1835.4
+greedy_seen,60,"32.8837,-116.5406,10:360",summit,summit 1590 m,32.88374,-116.54057,1599.6
+greedy_seen,61,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+greedy_seen,62,"32.6193,-116.6346,10:360",summit,summit 1008 m,32.61933,-116.63464,1017.8
+greedy_seen,63,"33.3582,-116.8620,10:360",tower:HPWREN,"Palomar Observatory, Palomar Mountain",33.35821,-116.86202,1733.0
+greedy_seen,64,"32.9407,-116.5372,3:360",tower:HPWREN,"La Cima relay, between Cuyamaca and Laguna mountains",32.94073,-116.53722,1484.0
+greedy_seen,65,"33.0968,-116.9714,10:360",tower:ALERTCalifornia,SD Safari Park East 1,33.09683,-116.97142,303.5
+greedy_seen,66,"33.5009,-117.3845,10:360",summit,summit 897 m,33.50085,-117.38445,906.8
+greedy_seen,67,"33.4445,-117.3913,10:360",summit,summit 955 m,33.44451,-117.39132,965.4
+greedy_seen,68,"33.4342,-117.2808,10:360",summit,summit 440 m,33.43421,-117.28077,450.1
+greedy_seen,69,"33.3687,-116.5351,10:360",summit,summit 1644 m,33.36865,-116.53507,1653.7
+greedy_seen,70,"33.3502,-117.4600,10:360",summit,summit 398 m,33.35023,-117.45998,407.7
+greedy_locatable,1,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+greedy_locatable,2,"33.3085,-116.8454,10:360",summit,summit 1736 m,33.30851,-116.84544,1746.0
+greedy_locatable,3,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+greedy_locatable,4,"33.2337,-116.9031,10:360",summit,summit 1177 m,33.23374,-116.90311,1186.7
+greedy_locatable,5,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+greedy_locatable,6,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+greedy_locatable,7,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892,1091.5
+greedy_locatable,8,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+greedy_locatable,9,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+greedy_locatable,10,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253,943.0
+greedy_locatable,11,"32.6838,-116.4801,10:360",summit,summit 1198 m,32.68381,-116.48014,1208.3
+greedy_locatable,12,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+greedy_locatable,13,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+greedy_locatable,14,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+greedy_locatable,15,"32.7970,-116.5323,10:360",summit,summit 1477 m,32.79705,-116.53233,1486.7
+greedy_locatable,16,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857,689.2
+greedy_locatable,17,"32.6193,-116.6346,10:360",summit,summit 1008 m,32.61933,-116.63464,1017.8
+greedy_locatable,18,"33.4342,-117.2808,10:360",summit,summit 440 m,33.43421,-117.28077,450.1
+greedy_locatable,19,"33.1964,-117.1057,10:360",summit,summit 530 m,33.19636,-117.10567,539.8
+greedy_locatable,20,"33.1774,-116.4334,10:360",summit,summit 1392 m,33.1774,-116.43345,1402.3
+greedy_locatable,21,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+greedy_locatable,22,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672,1636.7
+greedy_locatable,23,"33.1649,-116.6202,10:360",summit,summit 1739 m,33.16493,-116.62022,1748.6
+greedy_locatable,24,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+greedy_locatable,25,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+greedy_locatable,26,"33.3947,-116.6058,10:360",summit,summit 1875 m,33.39466,-116.6058,1885.3
+greedy_locatable,27,"32.6210,-116.2954,10:360",summit,summit 1238 m,32.62096,-116.29543,1248.0
+greedy_locatable,28,"32.6448,-116.7177,10:360",summit,summit 1002 m,32.6448,-116.71772,1011.5
+greedy_locatable,29,"33.3665,-117.4998,10:360",summit,summit 516 m,33.36649,-117.49981,525.6
+greedy_locatable,30,"32.5960,-116.9821,10:360",summit,summit 197 m,32.59604,-116.98208,206.8
+greedy_locatable,31,"32.5689,-117.0109,10:360",summit,summit 170 m,32.56895,-117.01092,180.1
+greedy_locatable,32,"32.6128,-116.3881,10:360",summit,summit 1129 m,32.61283,-116.38813,1139.5
+greedy_locatable,33,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+greedy_locatable,34,"32.8919,-116.4204,10:360",summit,summit 1906 m,32.89186,-116.4204,1915.8
+greedy_locatable,35,"33.3432,-116.3291,10:360",summit,summit 971 m,33.34319,-116.32908,980.6
+greedy_locatable,36,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+greedy_locatable,37,"32.9260,-116.4589,10:360",summit,summit 1786 m,32.926,-116.45885,1796.3
+greedy_locatable,38,"32.8128,-117.0322,10:360",summit,summit 478 m,32.81276,-117.0322,487.8
+greedy_locatable,39,"32.7960,-116.8715,10:360",summit,summit 570 m,32.79596,-116.87153,580.1
+greedy_locatable,40,"33.1687,-116.1677,10:360",summit,summit 358 m,33.16873,-116.16772,367.7
+greedy_locatable,41,"32.8317,-116.1341,10:360",summit,summit 558 m,32.83172,-116.13407,568.2
+greedy_locatable,42,"33.6298,-116.8480,10:360",tower:HPWREN,Red Mountain - Riverside County,33.62978,-116.848,1422.0
+greedy_locatable,43,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812,501.9
+greedy_locatable,44,"33.0533,-116.9889,10:360",summit,summit 636 m,33.05332,-116.98895,646.1
+greedy_locatable,45,"33.0165,-116.7630,10:360",summit,summit 948 m,33.01648,-116.76304,957.8
+greedy_locatable,46,"33.3443,-117.0967,10:360",summit,summit 548 m,33.34427,-117.09675,558.4
+greedy_locatable,47,"33.3139,-116.4966,10:360",summit,summit 1710 m,33.31393,-116.49662,1719.7
+greedy_locatable,48,"32.7385,-116.7163,10:360",summit,summit 1158 m,32.73853,-116.71635,1168.0
+greedy_locatable,49,"33.0067,-116.5859,10:360",summit,summit 1825 m,33.00673,-116.58588,1835.4
+greedy_locatable,50,"33.4971,-117.4682,10:360",summit,summit 699 m,33.49706,-117.46822,709.4
+greedy_locatable,51,"33.2576,-116.2336,10:360",summit,summit 390 m,33.25758,-116.23363,399.8
+greedy_locatable,52,"32.9710,-116.9560,10:360",summit,summit 808 m,32.97097,-116.95599,818.2
+greedy_locatable,53,"32.9563,-116.6786,10:360",summit,summit 1129 m,32.95634,-116.67858,1139.2
+greedy_locatable,54,"32.7938,-116.3627,10:360",summit,summit 1769 m,32.7938,-116.36272,1779.4
+greedy_locatable,55,"32.8436,-116.5742,10:360",summit,summit 1479 m,32.84364,-116.57421,1489.3
+greedy_locatable,56,"33.3687,-116.5351,10:360",summit,summit 1644 m,33.36865,-116.53507,1653.7
+greedy_locatable,57,"33.2700,-116.9079,10:360",summit,summit 976 m,33.27004,-116.90792,986.3
+greedy_locatable,58,"33.1053,-117.2353,10:360",tower:ALERTCalifornia,La Costa 1,33.10535,-117.23533,231.0
+greedy_locatable,59,"33.4087,-117.5499,10:360",summit,summit 279 m,33.40875,-117.54993,288.8
+greedy_locatable,60,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+greedy_locatable,61,"32.9975,-116.4080,10:360",summit,summit 1054 m,32.99751,-116.40804,1063.6
+greedy_locatable,62,"32.9829,-116.8990,10:360",summit,summit 652 m,32.98289,-116.89899,661.5
+greedy_locatable,63,"32.7629,-116.5138,10:360",summit,summit 1406 m,32.76291,-116.51379,1416.0
+greedy_locatable,64,"33.3582,-116.8620,10:360",tower:HPWREN,"Palomar Observatory, Palomar Mountain",33.35821,-116.86202,1733.0
+greedy_locatable,65,"33.1606,-117.0041,10:360",summit,summit 631 m,33.1606,-117.00405,640.7
+greedy_locatable,66,"33.1026,-116.2776,10:360",summit,summit 1112 m,33.10263,-116.27758,1122.4
+greedy_locatable,67,"32.8837,-116.5406,10:360",summit,summit 1590 m,32.88374,-116.54057,1599.6
+greedy_locatable,68,"32.6697,-116.6401,10:360",summit,summit 924 m,32.66972,-116.64013,934.4
+greedy_locatable,69,"33.4963,-117.3449,10:360",tower:HPWREN,"Redondo Mesa, Murrieta - Riverside County",33.49631,-117.34486,884.0
+greedy_locatable,70,"33.3502,-117.4600,10:360",summit,summit 398 m,33.35023,-117.45998,407.7
+milp_seen_k1,1,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k2,1,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+milp_seen_k2,2,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k3,1,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+milp_seen_k3,2,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k3,3,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k4,1,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k4,2,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+milp_seen_k4,3,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k4,4,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k5,1,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k5,2,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k5,3,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k5,4,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k5,5,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k6,1,"33.3443,-117.0967,10:360",summit,summit 548 m,33.34427,-117.09675,558.4
+milp_seen_k6,2,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k6,3,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k6,4,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k6,5,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k6,6,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k7,1,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+milp_seen_k7,2,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k7,3,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k7,4,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k7,5,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k7,6,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k7,7,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k8,1,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+milp_seen_k8,2,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k8,3,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k8,4,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k8,5,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k8,6,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k8,7,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k8,8,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k9,1,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+milp_seen_k9,2,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k9,3,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k9,4,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k9,5,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k9,6,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k9,7,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k9,8,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k9,9,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k10,1,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+milp_seen_k10,2,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k10,3,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k10,4,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k10,5,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k10,6,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+milp_seen_k10,7,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k10,8,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k10,9,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k10,10,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k11,1,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525,652.0
+milp_seen_k11,2,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k11,3,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k11,4,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k11,5,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k11,6,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428,1372.6
+milp_seen_k11,7,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k11,8,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k11,9,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k11,10,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k11,11,"32.6472,-116.3180,35:360",tower:HPWREN,"White Star, near Boulevard",32.64723,-116.31798,1258.9
+milp_seen_k12,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k12,2,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k12,3,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k12,4,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k12,5,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k12,6,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k12,7,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k12,8,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+milp_seen_k12,9,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k12,10,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k12,11,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k12,12,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812,501.9
+milp_seen_k13,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k13,2,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k13,3,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k13,4,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k13,5,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k13,6,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k13,7,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k13,8,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k13,9,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k13,10,"33.4963,-117.3449,10:360",tower:HPWREN,"Redondo Mesa, Murrieta - Riverside County",33.49631,-117.34486,884.0
+milp_seen_k13,11,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k13,12,"32.6472,-116.3180,35:360",tower:HPWREN,"White Star, near Boulevard",32.64723,-116.31798,1258.9
+milp_seen_k13,13,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812,501.9
+milp_seen_k14,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k14,2,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k14,3,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662,1872.5
+milp_seen_k14,4,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k14,5,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k14,6,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k14,7,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k14,8,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+milp_seen_k14,9,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k14,10,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k14,11,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k14,12,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k14,13,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233,484.4
+milp_seen_k14,14,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812,501.9
+milp_seen_k15,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k15,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k15,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k15,4,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k15,5,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k15,6,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k15,7,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k15,8,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k15,9,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+milp_seen_k15,10,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k15,11,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k15,12,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k15,13,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k15,14,"33.1106,-117.1530,10:360",tower:HPWREN+ALERTCalifornia,"Coronado Hills, Harmony Grove",33.11063,-117.15296,498.2
+milp_seen_k15,15,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233,484.4
+milp_seen_k16,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k16,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k16,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k16,4,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k16,5,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k16,6,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k16,7,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k16,8,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k16,9,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k16,10,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544,1251.6
+milp_seen_k16,11,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k16,12,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k16,13,"33.4963,-117.3449,10:360",tower:HPWREN,"Redondo Mesa, Murrieta - Riverside County",33.49631,-117.34486,884.0
+milp_seen_k16,14,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k16,15,"32.6472,-116.3180,35:360",tower:HPWREN,"White Star, near Boulevard",32.64723,-116.31798,1258.9
+milp_seen_k16,16,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812,501.9
+milp_seen_k17,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k17,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k17,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k17,4,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k17,5,"33.1091,-117.1558,10:360",summit,summit 522 m,33.10913,-117.1558,531.8
+milp_seen_k17,6,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k17,7,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k17,8,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k17,9,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k17,10,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561,853.6
+milp_seen_k17,11,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k17,12,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k17,13,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k17,14,"33.4963,-117.3449,10:360",tower:HPWREN,"Redondo Mesa, Murrieta - Riverside County",33.49631,-117.34486,884.0
+milp_seen_k17,15,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k17,16,"32.6472,-116.3180,35:360",tower:HPWREN,"White Star, near Boulevard",32.64723,-116.31798,1258.9
+milp_seen_k17,17,"33.1053,-117.2353,10:360",tower:ALERTCalifornia,La Costa 1,33.10535,-117.23533,231.0
+milp_seen_k18,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k18,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k18,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k18,4,"33.3188,-117.4064,10:360",summit,summit 329 m,33.31881,-117.40643,338.6
+milp_seen_k18,5,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k18,6,"33.1893,-116.7411,10:360",summit,summit 1362 m,33.18931,-116.74107,1371.8
+milp_seen_k18,7,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k18,8,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k18,9,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k18,10,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k18,11,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k18,12,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k18,13,"32.6210,-116.2954,10:360",summit,summit 1238 m,32.62096,-116.29543,1248.0
+milp_seen_k18,14,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k18,15,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k18,16,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k18,17,"33.1106,-117.1530,10:360",tower:HPWREN+ALERTCalifornia,"Coronado Hills, Harmony Grove",33.11063,-117.15296,498.2
+milp_seen_k18,18,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233,484.4
+milp_seen_k19,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k19,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k19,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k19,4,"33.3188,-117.4064,10:360",summit,summit 329 m,33.31881,-117.40643,338.6
+milp_seen_k19,5,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k19,6,"33.1893,-116.7411,10:360",summit,summit 1362 m,33.18931,-116.74107,1371.8
+milp_seen_k19,7,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k19,8,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k19,9,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k19,10,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k19,11,"32.7970,-116.5323,10:360",summit,summit 1477 m,32.79705,-116.53233,1486.7
+milp_seen_k19,12,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k19,13,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k19,14,"32.6210,-116.2954,10:360",summit,summit 1238 m,32.62096,-116.29543,1248.0
+milp_seen_k19,15,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k19,16,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k19,17,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k19,18,"33.1106,-117.1530,10:360",tower:HPWREN+ALERTCalifornia,"Coronado Hills, Harmony Grove",33.11063,-117.15296,498.2
+milp_seen_k19,19,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233,484.4
+milp_seen_k20,1,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293,676.3
+milp_seen_k20,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853,1764.7
+milp_seen_k20,3,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451,456.6
+milp_seen_k20,4,"33.3188,-117.4064,10:360",summit,summit 329 m,33.31881,-117.40643,338.6
+milp_seen_k20,5,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797,1993.9
+milp_seen_k20,6,"33.1893,-116.7411,10:360",summit,summit 1362 m,33.18931,-116.74107,1371.8
+milp_seen_k20,7,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945,1715.6
+milp_seen_k20,8,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377,524.9
+milp_seen_k20,9,"32.9563,-116.6786,10:360",summit,summit 1129 m,32.95634,-116.67858,1139.2
+milp_seen_k20,10,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003,1119.5
+milp_seen_k20,11,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596,1279.5
+milp_seen_k20,12,"32.7970,-116.5323,10:360",summit,summit 1477 m,32.79705,-116.53233,1486.7
+milp_seen_k20,13,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746,1418.6
+milp_seen_k20,14,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331,1165.6
+milp_seen_k20,15,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888,1185.9
+milp_seen_k20,16,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761,621.0
+milp_seen_k20,17,"32.5596,-117.1289,3:360",tower:HPWREN,"Tijuana Estuary, south of San Diego near border",32.55957,-117.12886,6.0
+milp_seen_k20,18,"32.6472,-116.3180,35:360",tower:HPWREN,"White Star, near Boulevard",32.64723,-116.31798,1258.9
+milp_seen_k20,19,"33.1106,-117.1530,10:360",tower:HPWREN+ALERTCalifornia,"Coronado Hills, Harmony Grove",33.11063,-117.15296,498.2
+milp_seen_k20,20,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233,484.4

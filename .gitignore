@@ -1,0 +1,62 @@
+# Only code, derived results and documentation are versioned.
+# Data, environments, tools, model weights and caches stay local;
+# the trained models are published as GitHub Release assets (see models/README.md).
+
+# 1) Ignore everything at the top level, then re-include what is shared
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/experiments/
+!/models/
+!/patches/
+!/paper/
+/paper/*
+!/paper/tables/
+
+# 2) Never versioned anywhere
+__pycache__/
+*.pyc
+*.log
+*.done
+done.txt
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.zip
+
+# 3) Large, regenerable or machine-specific files in experiments/
+/experiments/video/features/
+/experiments/geo/coverage_risk/store_cache.npz
+/experiments/**/train_interrupted_*/
+/experiments/**/weights/
+# copies of the benchmark's label files (get them from the dataset)
+/experiments/**/gt/
+# Ultralytics run settings and fold lists hold absolute local paths;
+# folds.csv in each CV folder is the portable fold assignment
+/experiments/**/args.yaml
+/experiments/**/data.yaml
+/experiments/*_cv/fold*/heldout.txt
+/experiments/*_cv/fold*/train.txt
+/experiments/*_cv/fold*/val.txt
+# local dataset config (copy experiments/configs/pyro25.example.yaml)
+/experiments/configs/pyro25.yaml
+
+# 4) Per-image predictions (about 15,800 small label files) and per-frame video tables:
+#    regenerated from the released models (README, "What is not stored")
+/experiments/**/oof/
+/experiments/**/oof_tau/
+/experiments/**/preds/
+/experiments/**/gt_val/
+/experiments/y8s_640_e*_b32/models/
+/experiments/video/frames.csv
+/experiments/video/dets_e50.csv

@@ -1,0 +1,2 @@
+Prediction Folder,Model Name,Confidence Threshold,Precision,Recall,F1 Score,TP,FP,FN
+test:pyronear,y8s_640_e50_b32,0.06,0.6666666666666666,0.7868852459016393,0.7218045112781954,96,48,26

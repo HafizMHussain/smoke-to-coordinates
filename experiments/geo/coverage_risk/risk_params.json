@@ -1,0 +1,75 @@
+{
+ "run": "2026-12-15 10:32",
+ "range_km": 40.0,
+ "smoke_h_m": 100,
+ "k": 10,
+ "train_years": [
+  2016,
+  2017,
+  2018
+ ],
+ "test_years": [
+  2019,
+  2020,
+  2021
+ ],
+ "ignitions_per_year": {
+  "2016": 82,
+  "2017": 137,
+  "2018": 115,
+  "2019": 150,
+  "2020": 307,
+  "2021": 327
+ },
+ "n_grid": 44063,
+ "n_blocks": 28633,
+ "housing_units": 1228505.0,
+ "h_grid_km": [
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  5.0,
+  8.0,
+  12.0
+ ],
+ "eps_grid": [
+  0.01,
+  0.03,
+  0.1,
+  0.3
+ ],
+ "kde_bandwidth_km": 2.0,
+ "chosen_model": "hgb_kde",
+ "chosen_eps": 0.01,
+ "hgb": {
+  "loss": "poisson",
+  "learning_rate": 0.05,
+  "max_iter": 300,
+  "max_leaf_nodes": 15,
+  "min_samples_leaf": 100,
+  "l2_regularization": 1.0,
+  "random_state": 0
+ },
+ "features": [
+  "log1p housing within 1 km",
+  "log1p housing within 5 km",
+  "log distance to housing (km)",
+  "elevation (km)",
+  "slope (deg)",
+  "northness"
+ ],
+ "radii_km": [
+  1.0,
+  2.0,
+  5.0
+ ],
+ "main_radius_km": 2.0,
+ "n_random": 200,
+ "n_boot": 2000,
+ "block_km": 10.0,
+ "n_test_blocks": 98,
+ "test_exposure_median": 238.5,
+ "test_exposure_zero_share": 0.11096938775510204,
+ "test_exposure_top10pct_share": 0.6369768392357346
+}

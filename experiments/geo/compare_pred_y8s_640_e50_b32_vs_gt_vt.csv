@@ -1,0 +1,4 @@
+gt_fire_id,t_first,sites,splits,gt_n_rays,found,pred_fire_ids,pred_n_rays,pred_sites,d_pred_gt_km,inc_uid,gt_err_km,pred_err_km,gt_err_uncal_km,gt_err_cal_km,pred_err_uncal_km,pred_err_cal_km
+0,2019-09-24T21:58:28,bl2;sm,test,14,1,0;3;4,13,bl2;sm,0.125,2019-CACNF-002780,9.002,9.086,8.979,9.27,9.017,5.975
+1,2019-09-24T22:04:27,sm;wc,test,10,1,1;2,10,sm;wc,0.198,2019-CAMVU-014018,8.538,8.54,8.538,5.855,8.54,3.247
+2,2020-06-01T20:53:23,mlo;om,test;val,10,0,,,,,,,,,,,

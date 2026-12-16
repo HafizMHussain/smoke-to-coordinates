@@ -1,0 +1,11 @@
+
+Group         Confidence Threshold Precision Recall   F1 TP  FP  FN
+-----         -------------------- --------- ------   -- --  --  --
+test (all)    0.06                      0.72   0.72 0.72 352 135 135
+test:hpwren   0.06                      0.75   0.70 0.72 158 52  68
+test:awf      0.06                      0.67   0.66 0.67 51  25  26
+test:pyronear 0.06                      0.67   0.79 0.72 96  48  26
+test:chile    0.06                      0.81   0.78 0.80 43  10  12
+test:adf      0.06                      1.00   0.57 0.73 4   0   3
+
+

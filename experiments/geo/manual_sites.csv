@@ -1,0 +1,3 @@
+source,site,lat,lon,elev_m,coord_source,name,note
+hpwren,sp,33.71115,-117.53410,1728,"ASSUMED = HPWREN stgo (sites.js)","Santiago Peak - Orange County (assumed)","code 'sp' used 2018-06..2020-12, not in current sites.js; assumed renamed to 'stgo'. UNVERIFIED: exclude from quantitative geolocation until confirmed"
+hpwren,ml,32.83989,-116.42658,1872,"ASSUMED = HPWREN mlo (sites.js)","Mount Laguna Observatory (assumed)","code 'ml' used 2016-07..2020-06, 'mlo' from 2020-03; assumed rename. UNVERIFIED: could also be another Laguna Mountains site (e.g. Monument Peak 'mp', 5.9 km away)"

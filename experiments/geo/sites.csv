@@ -1,0 +1,180 @@
+source,site,partner,img_train,img_val,img_test,seq_train,seq_val,seq_test,n_cameras,azimuths,lat,lon,elev_m,hfov_deg,coord_source,meta_id,meta_name,note
+adf,adf-1320,,0,0,7,0,0,1,1,,,,,,,,,
+adf,adf-1340,,1,0,0,1,0,0,1,,,,,,,,,
+adf,adf-5882,,1,0,0,1,0,0,1,,,,,,,,,
+adf,adf-5993,,5,0,0,1,0,0,1,,,,,,,,,
+awf,aeneas,,2,0,0,2,0,0,1,0,,,,,,,,"no camera-layer match; candidates: allenpeak = Allen Peak (CA), Axis-HaydenPeak = Hayden Peak (ID), Axis-FallenLeaf = Fallen Leaf Lake (CA)"
+awf,alderhill,,1,0,0,1,0,0,1,,39.352402,-120.195396,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-AlderHill,Alder Hill (CA),
+awf,alta,,0,0,1,0,0,1,1,,41.81,-118.6428,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Alta,Alta Peak (Nevada),
+awf,anderson,,1,0,0,1,0,0,1,,46.459168,-119.898909,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Anderson,Anderson (WA),
+awf,angel,,1,0,0,1,0,0,1,,36.319,-115.573997,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Angel,Angel Peak (NV),
+awf,arlington,,2,0,0,2,0,0,1,230;232,,,,,,,,"no camera-layer match; candidates: rincon = Mt. Rincon 1 (CA), lexingtonhill = Lexington Hill 1 (CA), Axis-Charleston = Mt. Charleston (NV)"
+awf,armstronglookout1,,5,0,0,1,0,0,1,,38.542347,-120.384285,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-ArmstrongLookout1,Armstrong Lookout 1 (CA),
+awf,babbitt,,9,0,0,3,0,0,1,81;202,39.601974,-120.105804,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Babbitt,Babbitt Peak (CA),
+awf,baldca,,13,0,13,3,0,2,1,69;132;205;241,38.903,-120.704002,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-BaldCA,Bald Mtn ElDorado (CA),
+awf,baldmtndeervalley,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: bearvalley = Bear Valley Resort 1 (CA), Axis-LittleValley = Little Valley, NV (NV), baldmtntower = Bald Mtn. Tower (Los Angeles) 1 (CA)"
+awf,baldnv,,1,0,0,1,0,0,1,,38.807999,-119.523003,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-BaldNV,Bald Mtn NV (NV),
+awf,baldyjacksonor,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: jackson = Mt. Jackson 1 (CA), Axis-TableMtnJackson2 = Table Mtn Jackson 2 (OR)"
+awf,beatysbutte,,1,0,0,1,0,0,1,,42.385915,-119.332122,,,AlertWest Oregon layer (n=1),Axis-BeatyButte,Beaty Butte (OR),alias (high): Beaty Butte (OR); spelling
+awf,bendodot,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: benbolte = Ben Bolte 1 (CA), bluemtnmodoc = Blue Mtn. (Modoc) 1 (CA)"
+awf,bennettmtn,,1,0,0,1,0,0,1,,43.249199,-115.434059,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-BennettMtn,Bennett Mtn ID (ID),
+awf,berryessa,,5,0,0,1,0,0,1,59,38.662998,-122.189301,,,"Cal OES layer, Alert California (n=1)",berryessa,Berryessa Peak (CA),
+awf,bigbaldmtn,,1,0,0,1,0,0,1,,39.965199,-115.561203,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-BigBaldMtn,Big Bald Mtn (NV),
+awf,bighill,,49,8,1,10,1,1,1,28;57;60;77;86;151;153;154;195;228;358,38.842541,-120.407784,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-BigHill,Big Hill (CA),
+awf,biglookout,,1,0,0,1,0,0,1,,44.608831,-117.278135,,,AlertWest Oregon layer (n=1),Axis-BigLookout,Big Lookout (OR),
+awf,brightwood,,1,0,0,1,0,0,1,,45.39741,-122.03987,,,AlertWest Oregon layer (n=1),Axis-Brightwood,Brightwood (OR),
+awf,bryantmtn1,,1,0,0,1,0,0,1,,42.033887,-121.275861,,,AlertWest Oregon layer (n=1),Axis-BryantMtn2,Bryant Mtn 2 (OR),alias (high): Bryant Mtn (OR); camera 1 of the same tower as camera 2
+awf,bryantmtn2,,1,0,0,1,0,0,1,,42.033887,-121.275861,,,AlertWest Oregon layer (n=1),Axis-BryantMtn2,Bryant Mtn 2 (OR),
+awf,buck,,5,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: Axis-Buckskin = Buckskin Mtn (NV), buckrock = Buck Rock 1 (CA), buckhorn = Buckhorn Peak (CA)"
+awf,cave,,0,0,1,0,0,1,1,,39.160831,-114.614952,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Cave,Cave Mtn (NV),
+awf,cave2,,1,0,0,1,0,0,1,,39.160831,-114.614952,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Cave2,Cave Mtn 2 (NV),
+awf,cavejunction,,1,0,0,1,0,0,1,,42.15653,-123.64339,,,AlertWest Oregon layer (n=1),Axis-CaveJunction,Cave Junction (OR),
+awf,central,,1,0,0,1,0,0,1,,42.360182,-122.950644,,,AlertWest Oregon layer (n=1),Axis-CentralPoint,Central Point (OR),alias (medium): Central Point (OR); abbreviation
+awf,chimneypeak,,1,0,0,1,0,0,1,,39.460079,-119.958244,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-ChimneyPeak,Chimney Peak (NV),
+awf,coopr,,1,0,0,1,0,0,1,,45.457522,-122.86926,,,AlertWest Oregon layer (n=1),Axis-Cooper,Cooper (OR),alias (medium): Cooper (OR); abbreviation
+awf,cottonwood,,1,0,0,1,0,0,1,,44.16304,-117.655047,,,AlertWest Oregon layer (n=1),Axis-CottonwoodOR,Cottonwood OR (OR),alias (medium): Cottonwood (OR); the only Cottonwood camera in the layers
+awf,crestview,,1,0,0,1,0,0,1,,44.001364,-123.108262,,,AlertWest Oregon layer (n=1),Axis-Crestview,Crestview (OR),
+awf,crook1,,7,0,0,1,0,0,1,156,36.450699,-119.151199,,,"Cal OES layer, Alert California (n=2)",crook,Colvin Mtn. 1 (CA),alias (medium): ALERTCalifornia id 'crook' (layer Location: Colvin Mtn.); name match only
+awf,ctc,,1,0,0,1,0,0,1,14,39.207699,-120.126022,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-CTC,Dollar Point (CA),
+awf,cupertinohills,,7,0,0,1,0,0,1,73,37.291801,-122.106003,,,"Cal OES layer, Alert California (n=1)",cupertinohills,Cupertino Hills (CA),
+awf,deadmountain,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: junemountain = June Mountain 1 (CA), Axis-DryMountain2 = Dry Mountain 2 (OR), soldiermountain = Soldier Mountain 1 (CA)"
+awf,deathballmtn,,2,0,0,1,0,0,1,,44.13468,-122.27601,,,AlertWest Oregon layer (n=1),Axis-DeathballMtn,Deathball Mtn (OR),
+awf,delano,,0,0,1,0,0,1,1,,41.617599,-114.263924,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Delano,Delano (NV),
+awf,eaglepeak,,1,0,0,1,0,0,1,,39.556999,-119.3638,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-EaglePeak,Eagle Peak (NV),
+awf,edgewoodtahoeresort,,1,0,0,1,0,0,1,,38.970798,-119.946198,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-EdgewoodTahoeResort,Edgewood Tahoe Resort (NV),
+awf,elephant,,7,0,0,1,0,0,1,,46.52219,-120.335476,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Elephant,Elephant (WA),
+awf,ellamtn1,,0,1,0,0,1,0,1,,37.459156,-114.467247,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-EllaMtn1,Ella Mtn 1 (NV),
+awf,ellamtn2,,1,0,0,1,0,0,1,,37.459156,-114.467247,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-EllaMtn2,Ella Mtn 2 (NV),
+awf,emerald,,1,0,0,1,0,0,1,,38.9739,-120.099899,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Emerald,DL Bliss State Park (CA),
+awf,fairview,,7,0,0,1,0,0,1,24,39.225079,-118.152611,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Fairview,Fairview Peak (NV),
+awf,fairview2,,1,0,0,1,0,0,1,,39.225079,-118.152611,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Fairview2,Fairview Peak 2 (NV),
+awf,farnsworth,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: oatnorth = Oat Mtn. North 1 (CA), bearmtnsouth = Bear Mtn. (San Bernardino) South (CA), bearmtnnorth = Bear Mtn. (San Bernardino) North (CA)"
+awf,fishrim1,,1,0,0,1,0,0,1,,42.186853,-119.925056,,,AlertWest Oregon layer (n=1),Axis-FishCreekRim,Fish Creek Rim (OR),alias (medium): Fish Creek Rim (OR); abbreviation
+awf,fortyninemtn,,1,0,0,1,0,0,1,,41.567753,-119.908277,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-FortyNineMtn,Fortynine Mtn (NV),
+awf,fox,,1,0,0,1,0,0,1,,41.025536,-119.558212,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Fox,Fox Mtn (NV),
+awf,geyserpeak,,0,0,7,0,0,1,1,262,38.764601,-122.845188,,,"Cal OES layer, Alert California (n=2)",geyser,Geyser Peak 1 (CA),alias (high): Geyser Peak (CA); ALERTCalifornia renamed the camera id
+awf,graffpoint,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: Axis-CentralPoint = Central Point (OR), highpoint = High Point (North) (CA), grapevine = Grapevine 1 (CA)"
+awf,harnessmtn,,0,5,0,0,1,0,1,,43.52216,-123.10734,,,AlertWest Oregon layer (n=1),Axis-HarnessMtn,Harness Mtn (OR),
+awf,harveygap,,1,0,0,1,0,0,1,,,,,,,,,no camera-layer match; candidates: harvard = Mt. Harvard 1 (CA)
+awf,heavenly,,21,1,6,5,1,1,1,4;220;232;241;243;256,38.927341,-119.931679,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Heavenly,Heavenly Ski Area (CA),
+awf,heavenly2,,4,0,0,1,0,0,1,,38.927341,-119.931679,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Heavenly2,Heavenly Ski Area 2 (CA),
+awf,highlandpeaknv1,,1,0,0,1,0,0,1,,37.894161,-114.578865,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-HighlandPeakNV1,Highland Peak NV 1 (NV),
+awf,hillside,,1,0,0,1,0,0,1,,39.525974,-119.675804,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Hillside,Hillside NV (NV),
+awf,homewood,,7,0,0,1,0,0,1,70,39.082802,-120.17453,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Homewood1,Homewood Ski Area 1 (CA),alias (high): Homewood Ski Area (CA); same tower as Homewood1/2
+awf,homewood1,,1,0,0,1,0,0,1,,39.082802,-120.17453,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Homewood1,Homewood Ski Area 1 (CA),
+awf,homewood2,,0,1,0,0,1,0,1,,39.082802,-120.17453,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Homewood2,Homewood Ski Area 2 (CA),
+awf,jacks,,2,0,0,2,0,0,1,4,41.50853,-115.98867,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Jacks,Jacks Peak (NV),
+awf,jackspeakut,,0,0,1,0,0,1,1,,,,,,,,,"no camera-layer match; candidates: cactuspeak = Cactus Peak 1 (CA), Axis-HawkinsPeak = Hawkins Peak (CA), Axis-Jacks = Jacks Peak (NV)"
+awf,kennedymine,,0,1,0,0,1,0,1,,38.3675,-120.780602,,,"Cal OES layer, Alert California (n=1)",kennedymine,Kennedy Mine (CA),
+awf,knoll,,7,0,0,1,0,0,1,177,41.631458,-114.628036,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Knoll,Knoll Mtn (NV),
+awf,lakemountain,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: Axis-TableMountain = Table Mountain (OR), silvermountain = Silver Mtn. 1 (CA), littlemountain = Little Mtn. 1 (CA)"
+awf,lamoille,,1,0,0,1,0,0,1,,40.8116,-115.699799,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Lamoille,Lamoille 1 (NV),
+awf,lamoille2,,0,0,1,0,0,1,1,,40.8116,-115.699799,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Lamoille2,Lamoille 2 (NV),
+awf,leek,,1,0,0,1,0,0,1,,38.629002,-120.277,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Leek,Leek Springs (CA),
+awf,lewis,,0,1,0,0,1,0,1,,40.403351,-116.861664,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Lewis,Mt. Lewis 1 (NV),
+awf,lincoln,,0,0,8,0,0,1,1,301,39.28772,-120.328888,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Lincoln,Mt. Lincoln (CA),
+awf,littlevalley,,0,1,0,0,1,0,1,,39.247799,-119.872101,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-LittleValley,"Little Valley, NV (NV)",
+awf,longmtnjacksonor,,5,0,0,1,0,0,1,,42.49415,-122.83368,,,AlertWest Oregon layer (n=1),Axis-LongMtn,Long Mtn (OR),"alias (high): Long Mtn, Jackson County (OR)"
+awf,loop1,,0,0,6,0,0,1,1,298,34.353664,-118.416656,,,"Cal OES layer, Alert California (n=2)",loop,LACFD Camp Nine 1 (Loop) (CA),alias (high): LACFD Camp Nine (Loop) (CA)
+awf,lowerdeer,,7,0,0,1,0,0,1,226,,,,,,,,"no camera-layer match; candidates: lowermtveeder = Lower Mt. Veeder 1 (CA), lowerlake = Lower Lake 2 (CA), lowermeyersgrade = Lower Meyers Grade 1 (CA)"
+awf,mahogany,,1,0,0,1,0,0,1,,43.25041,-117.23834,,,AlertWest Oregon layer (n=1),Axis-Mahogany,Mahogany (OR),
+awf,martis,,1,0,0,1,0,0,1,,39.292,-120.036003,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Martis,Martis Peak (CA),
+awf,maryspeak,,1,0,0,1,0,0,1,,44.507401,-123.572427,,,AlertWest Oregon layer (n=1),Axis-MarysPeak,Marys Peak (OR),
+awf,mcclellan,,9,0,0,2,0,0,1,155;180,39.258999,-119.698997,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-McPeak,McClellan Peak NV (NV),alias (high): McClellan Peak NV; layer id is McPeak
+awf,mcclelland,,8,0,7,1,0,1,1,180;187,39.258999,-119.698997,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-McPeak,McClellan Peak NV (NV),"alias (medium): spelling variant of mcclellan (same NV Seismo Lab series, same 180 deg view)"
+awf,midas,,1,0,0,1,0,0,1,,41.27285,-116.818611,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Midas,Midas Peak (NV),
+awf,mobile21,,1,0,0,1,0,0,1,0,,,,,,,,"no camera-layer match; candidates: rlmobile1 = Remotely Located HERD 1 (CA), lpdmobile = LPD Mobile 1 (CA), Axis-Lamoille2 = Lamoille 2 (NV)"
+awf,montezuma,,1,0,0,1,0,0,1,,37.7008,-117.3838,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Montezuma,Montezuma Pk (NV),
+awf,mtdanaher,,1,0,0,1,0,0,1,,38.744701,-120.667603,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-MtDanaher,Mt. Danaher (CA),
+awf,mtharrison,,1,0,0,1,0,0,1,,42.326168,-113.655701,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-MtHarrison,Mt. Harrison (ID),
+awf,mtzion1,,7,0,0,1,0,0,1,,38.38995,-120.652336,,,"Cal OES layer, Alert California (n=2)",mtzion,Mt. Zion 1 (CA),alias (medium): Mt. Zion (CA); only Mt Zion in the layers
+awf,mtzion2,,1,0,0,1,0,0,1,,38.38995,-120.652336,,,"Cal OES layer, Alert California (n=2)",mtzion,Mt. Zion 1 (CA),alias (medium): Mt. Zion (CA); camera 2 of the same site
+awf,newharmony,,1,0,0,1,0,0,1,,,,,,,,,no camera-layer match
+awf,noaa,,17,0,8,4,0,1,1,101;180;225;310;359,39.56823,-119.79586,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-NOAA,NOAA Reno NV (NV),
+awf,northmok,,4,0,0,1,0,0,1,,38.459393,-120.276169,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-NorthMok,North Mokelumne (CA),
+awf,oakridge,,12,0,0,2,0,0,1,315;333,38.7337,-123.289803,,,"Cal OES layer, Alert California (n=2)",oakridge,Oak Ridge 1 (CA),
+awf,peavine,,22,2,6,4,2,1,1,56;108;131;150;151;198,39.577221,-119.939743,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Peavine,Peavine Peak NV (NV),
+awf,peterson,,1,0,0,1,0,0,1,,44.505241,-122.961772,,,AlertWest Oregon layer (n=1),Axis-PetersonButte,Peterson Butte (OR),alias (medium): Peterson Butte (OR); abbreviation
+awf,piercemtn2,,1,0,0,1,0,0,1,,40.417099,-124.120468,,,"Cal OES layer, Alert California (n=2)",piercemtn,Pierce Mtn. 1 (CA),alias (high): Pierce Mtn (CA); camera 2 of the same site
+awf,pilotpeak,,1,0,0,1,0,0,1,,38.342892,-117.97422,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-PilotPeak,Pilot Peak NV (NV),
+awf,pine,,1,0,0,1,0,0,1,58,38.84362,-122.94696,,,"Cal OES layer, Alert California (n=1)",pine,Pine Mtn. (Sonoma) 1 (CA),
+awf,pinemtndeschutes1,,1,0,0,1,0,0,1,,43.811102,-120.874455,,,AlertWest Oregon layer (n=1),Axis-PineMtn1,Pine Mtn 1 (OR),"alias (medium): Pine Mtn, Deschutes County (OR)"
+awf,pinemtndeschutes2,,1,0,0,1,0,0,1,,43.811102,-120.874455,,,AlertWest Oregon layer (n=1),Axis-PineMtn1,Pine Mtn 1 (OR),"alias (medium): Pine Mtn, Deschutes County (OR); camera 2 of the same site"
+awf,portlandwesthills2,,1,0,0,1,0,0,1,,45.520326,-122.744679,,,AlertWest Oregon layer (n=1),Axis-PortlandWestHills2,Portland West Hills 2 (OR),
+awf,powdermtn,,0,1,0,0,1,0,1,,,,,,,,,"no camera-layer match; candidates: polemtn = Pole Mtn. Lookout 1 (CA), dyermtn = Dyer Mtn. 1 (CA), owensmtn = Owens Mtn. 1 (CA)"
+awf,prarieridge,,0,6,0,0,1,0,1,,44.2796,-123.59078,,,AlertWest Oregon layer (n=1),Axis-PrairieRidge,Prairie Peak (OR),alias (high): Prairie Ridge/Peak (OR); spelling
+awf,prospect2,,1,0,0,1,0,0,1,,39.44973,-115.998741,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Prospect2,Prospect Peak 2 (NV),
+awf,quarrymtn,,1,0,0,1,0,0,1,,,,,,,,,no camera-layer match
+awf,redcorral2,,0,5,0,0,1,0,1,,38.412952,-120.595154,,,"Cal OES layer, Alert California (n=2)",redcorral,Red Corral Rd 1 (CA),alias (high): Red Corral Rd (CA); camera 2 of the same site
+awf,rhinehartbutte,,1,0,0,1,0,0,1,,43.976952,-117.223621,,,AlertWest Oregon layer (n=1),Axis-RhinehartButte,Rhinehart Butte (OR),
+awf,riddle,,1,0,0,1,0,0,1,,43.100169,-118.499374,,,AlertWest Oregon layer (n=1),Axis-Riddle,Riddle (OR),
+awf,ridgetahoe,,0,1,0,0,1,0,1,,38.961693,-119.882668,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-RidgeTahoe,Ridge Tahoe NV (NV),
+awf,rockland,,1,0,0,1,0,0,1,,38.648998,-119.100998,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Rockland,Rockland (NV),
+awf,roguevalleymanor,,1,0,0,1,0,0,1,,42.30763,-122.83898,,,AlertWest Oregon layer (n=1),Axis-RogueValleyManor,Rogue Valley Manor (OR),
+awf,sagehens,,0,7,0,0,1,0,1,52,39.426414,-120.311867,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Sagehen5,Sage Hen (CA),alias (high): Sage Hen (CA)
+awf,satuspeak,,6,0,0,1,0,0,1,,46.257481,-120.753469,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-SatusPeak,Satus Peak Lookout (WA),
+awf,sierra,,14,0,0,2,0,0,1,346,38.795753,-120.062912,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Sierra,Sierra at Tahoe (CA),
+awf,slide,,6,0,0,2,0,0,1,4;259,39.314365,-119.883873,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Slide,Slide Mtn NV 1 (NV),
+awf,smithridgelane,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: smithridge = Smith Ridge (CA), Axis-SmithRidgeOR = Smith Ridge OR (OR), ridgeline = Ridgeline 1 (CA)"
+awf,snowvalley,,22,0,0,6,0,0,1,16;178;192;246;300,39.15419,-119.883171,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-SnowValley,Snow Valley Peak NV (NV),
+awf,steamboat,,1,0,0,1,0,0,1,,39.39584,-119.753265,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Steamboat,Steamboat NV (NV),
+awf,swales,,1,0,0,1,0,0,1,,40.935799,-116.051903,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Swales,Swales Mtn (NV),
+awf,tahoedonner,,0,1,0,0,1,0,1,,39.345982,-120.281319,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-TahoeDonner,Tahoe Donner (CA),
+awf,timberline,,1,0,0,1,0,0,1,,45.333059,-121.714497,,,AlertWest Oregon layer (n=1),Axis-Timberline,Timberline (OR),
+awf,uoregon1,,1,0,0,1,0,0,1,,44.04415,-123.07834,,,AlertWest Oregon layer (n=1),Axis-UOregon2,University of Oregon 2 (OR),alias (high): University of Oregon (OR); camera 1 of the same tower as camera 2
+awf,uoregon2,,1,0,0,1,0,0,1,,44.04415,-123.07834,,,AlertWest Oregon layer (n=1),Axis-UOregon2,University of Oregon 2 (OR),
+awf,virginia,,7,1,15,1,1,2,1,80;178;283,39.755695,-119.461349,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Virginia,Virginia Peak (NV),
+awf,wagontire,,1,0,0,1,0,0,1,,43.348685,-119.891531,,,AlertWest Oregon layer (n=1),Axis-Wagontire,Wagontire (OR),
+awf,wallsburg,,0,0,1,0,0,1,1,,,,,,,,,"no camera-layer match; candidates: healdsburg = Healdsburg 1 (CA), hallsridge = Halls Ridge 1 (CA)"
+awf,westmtnutah,,1,0,0,1,0,0,1,,,,,,,,,"no camera-layer match; candidates: owensmtn = Owens Mtn. 1 (CA), bearmtnsouth = Bear Mtn. (San Bernardino) South (CA), westpoint = West Point CA (CA)"
+awf,winters1,,0,0,6,0,0,1,1,,38.521198,-121.983101,,,"Cal OES layer, Alert California (n=2)",winters,Winters 1 (CA),alias (high): Winters (CA); camera 1 of the same site
+awf,woodson,,7,0,0,1,0,0,1,357,33.008732,-116.970917,,,"Cal OES layer, Alert California (n=1)",woodson,Mt. Woodson (CA),
+awf,zephyr,,1,0,0,1,0,0,1,,39.013,-119.936996,,,"Cal OES layer, Alert Wildfire (n=1)",Axis-Zephyr,"Zephyr, NV (Big George Ventures) (NV)",
+chile,gupo,,129,35,37,5,1,1,7,0;90;128;180;249;270;347,,,,,,,,
+chile,mostazal,,15,0,20,2,0,1,2,,,,,,,,,
+chile,peumo18,,67,0,0,2,0,0,2,,,,,,,,,
+chile,peumo5,,151,0,0,2,0,0,2,,,,,,,,,
+chile,tetasur,,46,0,0,2,0,0,2,,,,,,,,,
+hpwren,69bravo,,16,0,0,2,0,0,2,0;90,34.07458,-118.62789,748,90,HPWREN sites.js,69bravo,LA County FD Helibase 69Bravo,
+hpwren,bh,,93,12,8,13,2,1,4,0;180;270,33.33462,-116.91938,1664,90,HPWREN sites.js,bh,"Boucher Hill, on Palomar Mountain",
+hpwren,bl2,,55,7,15,7,1,2,3,0;90;180,32.98143,-117.1165,474,90,HPWREN sites.js,bl2,"Black Mountain, Rancho Penasquitos",
+hpwren,bm,,25,21,15,4,3,2,4,0;90;180;270,33.15992,-116.80807,1236,90,HPWREN sites.js,bm,"Big Black Mountain, northeast of Ramona",
+hpwren,cp,,15,0,0,2,0,0,1,180,32.94642,-116.60668,1980,90,HPWREN sites.js,cp,Cuyamaca Peak,
+hpwren,dwpgm,,8,0,0,1,0,0,1,0,34.08642,-118.54878,592,90,HPWREN sites.js,dwpgm,"Green Peak, Topanga State Park",
+hpwren,hp,,129,0,0,17,0,0,4,0;90;180;270,33.36302,-116.83622,1871,90,HPWREN sites.js,hp,"High Point, Palomar Mountain",
+hpwren,lo,,44,22,0,6,3,0,4,180;270,,,,,,,,site not in current HPWREN sites.js (retired/renamed?)
+hpwren,lp,,199,15,56,29,2,7,13,0;90;180;270,32.70153,-116.76457,1132,90,HPWREN sites.js,lp,"Lyons Peak, east of Jamul",
+hpwren,marconi,,7,0,0,1,0,0,1,0,33.5191,-117.48096,689,90,HPWREN sites.js,marconi,"Upper Talega (Marconi), just west of San Mateo Wilderness",
+hpwren,mg,,50,0,16,7,0,2,7,0;180;270,33.18891,-116.7606,1304,90,HPWREN sites.js,mg,"Mesa Grande, south of Lake Henshaw",
+hpwren,ml,,62,0,8,8,0,1,6,0;180;270,32.83989,-116.42658,1872,,ASSUMED = HPWREN mlo (sites.js),,Mount Laguna Observatory (assumed),"code 'ml' used 2016-07..2020-06, 'mlo' from 2020-03; assumed rename. UNVERIFIED: could also be another Laguna Mountains site (e.g. Monument Peak 'mp', 5.9 km away)"
+hpwren,mlo,,22,6,15,3,1,2,3,0;90;180,32.83989,-116.42658,1872,90,HPWREN sites.js,mlo,"Mount Laguna Observatory, Laguna Mountains",
+hpwren,mw,,0,8,7,0,1,1,2,90,33.00886,-116.97224,877,90,HPWREN sites.js,mw,Mount Woodson West (Palomar Comms tower),
+hpwren,om,,241,30,20,33,5,3,7,0;90;180;270,32.5948,-116.8447,1087,90,HPWREN sites.js,om,"Otay Mountain, east of Otay Mesa",
+hpwren,pi,,153,8,8,21,1,1,4,0;90;180;270,32.73467,-116.57775,1465,90,HPWREN sites.js,pi,"Los Pinos, south of Pine Valley",
+hpwren,rm,,163,40,0,23,5,0,4,0;90;180;270,33.40079,-117.19047,483,90,HPWREN sites.js,rm,"Red Mountain, Fallbrook - San Diego County",
+hpwren,sclm,,7,0,0,1,0,0,1,90,33.43143,-117.59739,268,90,HPWREN sites.js,sclm,San Clemente - Orange County,
+hpwren,sdsc,,8,8,0,1,1,0,1,90,32.884461,-117.23974,125,90,HPWREN sites.js,sdsc,"UCSD San Diego Supercomputer Center, La Jolla",
+hpwren,sjh,,6,0,0,1,0,0,1,0,33.50292,-117.60315,342,90,HPWREN sites.js,sjh,"San Juan Hills, San Juan Capistrano - Orange County",
+hpwren,sm,,95,4,16,13,1,2,5,0;90;180;270,32.69686,-116.93612,773,90,HPWREN sites.js,sm,"San Miguel, west of Jamul",
+hpwren,smertcs10,,14,0,8,2,0,1,2,,33.461186,-117.142426,630,90,HPWREN sites.js,smertcs10,"TCS10, SDSU Santa Margarita Ecological Reserve",
+hpwren,smertcs3,,16,0,0,2,0,0,1,45,33.452747,-117.178623,427,90,HPWREN sites.js,smertcs3,"TCS3, SDSU Santa Margarita Ecological Reserve",
+hpwren,smertcs8,,54,8,7,7,1,1,1,270,33.460765,-117.146776,629,90,HPWREN sites.js,smertcs8,"TCS8, SDSU Santa Margarita Ecological Reserve",
+hpwren,smertcs9,,59,16,0,8,2,0,2,,33.452159,-117.144299,717,90,HPWREN sites.js,smertcs9,"TCS9, SDSU Santa Margarita Ecological Reserve",
+hpwren,so,,15,8,16,2,1,2,6,0;180;270,33.3751,-116.62123,1410,90,HPWREN sites.js,so,"SDSU Sky Oaks Field Station, east of Temecula",
+hpwren,sp,,68,8,0,10,1,0,10,0;90;180;270,33.71115,-117.53410,1728,,ASSUMED = HPWREN stgo (sites.js),,Santiago Peak - Orange County (assumed),"code 'sp' used 2018-06..2020-12, not in current sites.js; assumed renamed to 'stgo'. UNVERIFIED: exclude from quantitative geolocation until confirmed"
+hpwren,syp,,32,0,8,4,0,1,3,0;270,34.52707,-119.97887,1310,90,HPWREN sites.js,syp,Santa Ynez Peak - Santa Barbara County,
+hpwren,tp,,32,0,4,4,0,1,3,90;180;270,33.52351,-116.42569,2657,90,HPWREN sites.js,tp,Toro Peak - Riverside County,
+hpwren,vo,,15,0,0,2,0,0,2,0;270,33.13826,-116.61702,1670,90,HPWREN sites.js,vo,"Volcan Tract III, Volcan Mountain",
+hpwren,wc,,130,0,7,18,0,1,3,0;90;180,33.00872,-116.97101,877,90,HPWREN sites.js,wc,"Mount Woodson CAL FIRE, west of Ramona",
+hpwren,wilson,,8,0,0,1,0,0,1,90,34.22451,-118.05867,1713,90,HPWREN sites.js,wilson,"Mount Wilson Observatory, Angeles National Forest",
+pyronear,brison,sdis-07,238,0,8,11,0,1,12,20;39;110;127;200;226;290,,,,,,,,
+pyronear,cabanelle,force-06,12,0,125,3,0,5,10,46;125;244;291;327,,,,,,,,
+pyronear,courmettes,force-06,24,116,0,3,5,0,9,80;160;212;275,,,,,,,,
+pyronear,croix-augas,sdis-77,103,0,0,8,0,0,8,8;59;110;161;212;220;265;316,,,,,,,,
+pyronear,ferion,,16,1,8,5,1,1,8,60;142;287,,,,,,,,
+pyronear,marguerite,sdis-07,178,0,1,8,0,1,9,29;185;282;339,,,,,,,,
+pyronear,salaunes-1,,9,1,1,2,1,1,5,,,,,,,,,
+pyronear,salaunes-2,,3,1,0,3,1,0,5,,,,,,,,,
+pyronear,serre-de-barre,sdis-07,21,0,0,6,0,0,8,0;4;50;108;160;250;300;350,,,,,,,,
+pyronear,st-peray,,2,0,6,2,0,1,3,,,,,,,,,
+pyronear,valbonne,force-06,123,0,0,8,0,0,9,67;138;223;349,,,,,,,,

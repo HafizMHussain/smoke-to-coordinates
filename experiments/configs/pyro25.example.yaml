@@ -1,0 +1,14 @@
+# PyroNear2025-I image dataset (Google Drive copy), Pyro25 subset ONLY.
+# Copy this file to pyro25.yaml and set `path` to your copy of the dataset.
+# samples-chile and samples-francia are byte-identical copies of Pyro25 images (same split),
+# so they are NOT added (that would double-weight them).
+# Counts: images 3675 / 488 / 536; label files 3298 / 441 / 489 (= the paper's 4,228 images).
+# NB: the paper's Table 1 lists val 489 / test 441, i.e. val and test look swapped vs this copy.
+# Images without a label file (377 / 47 / 47) are used as background (no smoke).
+path: /absolute/path/to/Datasets/datasets-pyro/Pyro25
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: smoke

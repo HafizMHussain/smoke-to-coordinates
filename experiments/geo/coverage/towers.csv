@@ -1,0 +1,160 @@
+network,key,name,src,lat,lon,z_obs,agl,fov,members
+N1,"33.3346,-116.9194,35","Boucher Hill, on Palomar Mountain",HPWREN,33.33462,-116.91938,1699.0,35.0,0/90;90/90;180/90;270/90,hpwren:bh
+N1,"32.9814,-117.1165,35","Black Mountain, Rancho Penasquitos",HPWREN,32.98143,-117.1165,509.0,35.0,0/90;90/90;180/90;270/90,hpwren:bl2
+N1,"33.1599,-116.8081,4","Big Black Mountain, northeast of Ramona",HPWREN,33.15992,-116.80807,1240.0,4.0,0/90;90/90;180/90;270/90,hpwren:bm
+N1,"32.9464,-116.6067,35",Cuyamaca Peak,HPWREN,32.94642,-116.60668,2015.0,35.0,0/90;90/90;180/90;270/90,hpwren:cp
+N1,"33.3630,-116.8362,20","High Point, Palomar Mountain",HPWREN,33.36302,-116.83622,1891.0,20.0,0/90;90/90;180/90;270/90,hpwren:hp
+N1,"32.7015,-116.7646,35","Lyons Peak, east of Jamul",HPWREN,32.70153,-116.76457,1168.1,35.0,0/90;90/90;180/90;270/90,hpwren:lp
+N1,"33.5191,-117.4810,7","Upper Talega (Marconi), just west of San Mateo Wilderness",HPWREN,33.5191,-117.48096,696.0,7.0,0/90;90/90;180/90;270/90,hpwren:marconi
+N1,"33.1889,-116.7606,20","Mesa Grande, south of Lake Henshaw",HPWREN,33.18891,-116.7606,1324.0,20.0,0/90;90/90;180/90;270/90,hpwren:mg
+N1,"32.8399,-116.4266,10","Mount Laguna Observatory, Laguna Mountains",HPWREN,32.83989,-116.42658,1882.0,10.0,0/90;90/90;180/90;270/90,hpwren:mlo
+N1,"33.0089,-116.9722,25",Mount Woodson West (Palomar Comms tower),HPWREN,33.00886,-116.97224,902.0,25.0,0/90;90/90;180/90;270/90,hpwren:mw;hpwren:wc
+N1,"32.5948,-116.8447,35","Otay Mountain, east of Otay Mesa",HPWREN,32.5948,-116.8447,1122.0,35.0,0/90;90/90;180/90;270/90,hpwren:om
+N1,"32.7347,-116.5777,15","Los Pinos, south of Pine Valley",HPWREN,32.73467,-116.57775,1480.0,15.0,0/90;90/90;180/90;182/36;182/60;270/90,hpwren:pi
+N1,"33.4008,-117.1905,35","Red Mountain, Fallbrook - San Diego County",HPWREN,33.40079,-117.19047,518.0,35.0,0/90;90/90;180/90;270/90,hpwren:rm
+N1,"33.4314,-117.5974,15",San Clemente - Orange County,HPWREN,33.43143,-117.59739,283.0,15.0,0/90;90/90;180/90;270/90,hpwren:sclm
+N1,"32.8845,-117.2397,30","UCSD San Diego Supercomputer Center, La Jolla",HPWREN,32.88446,-117.23974,162.8,30.0,90/90,hpwren:sdsc
+N1,"33.5029,-117.6031,20","San Juan Hills, San Juan Capistrano - Orange County",HPWREN,33.50292,-117.60315,362.0,20.0,0/90;90/90;180/90;270/90,hpwren:sjh
+N1,"32.6969,-116.9361,35","San Miguel, west of Jamul",HPWREN,32.69686,-116.93612,814.6,35.0,0/90;90/90;180/90;270/90,hpwren:sm
+N1,"33.4612,-117.1424,5","TCS10, SDSU Santa Margarita Ecological Reserve",HPWREN,33.46119,-117.14243,635.3,5.0,135/90;270/90,hpwren:smertcs10;hpwren:smertcs8
+N1,"33.4527,-117.1786,4","TCS3, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45275,-117.17862,438.3,4.0,45/90,hpwren:smertcs3
+N1,"33.4522,-117.1443,5","TCS9, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45216,-117.1443,722.0,5.0,0/90;90/90;180/90;270/90,hpwren:smertcs9
+N1,"33.3751,-116.6212,10","SDSU Sky Oaks Field Station, east of Temecula",HPWREN,33.3751,-116.62123,1424.1,10.0,0/90;180/90;270/90,hpwren:so
+N1,"33.5235,-116.4257,25",Toro Peak - Riverside County,HPWREN,33.52351,-116.42569,2682.0,25.0,0/90;90/90;180/90;270/90,hpwren:tp
+N1,"33.1383,-116.6170,20","Volcan Tract III, Volcan Mountain",HPWREN,33.13826,-116.61702,1690.0,20.0,0/90;90/90;180/90;270/90,hpwren:vo
+N2,"33.3346,-116.9194,35","Boucher Hill, on Palomar Mountain",HPWREN,33.33462,-116.91938,1699.0,35.0,0/90;90/90;180/90;270/90,hpwren:bh
+N2,"33.8242,-116.7576,4","Black Mountain Lookout, San Jacinto Mountains",HPWREN,33.82422,-116.75763,2381.0,4.0,0/90;90/90;180/90;270/90,hpwren:blkrc
+N2,"33.3079,-116.8550,12","Birch Hill, on Palomar Mountain",HPWREN,33.3079,-116.85501,1710.1,12.0,0/90;90/90;180/90;270/90;270/180,hpwren:bi
+N2,"33.1599,-116.8081,4","Big Black Mountain, northeast of Ramona",HPWREN,33.15992,-116.80807,1240.0,4.0,0/90;90/90;180/90;270/90,hpwren:bm
+N2,"33.4284,-117.3825,60","Buffalo Bump, west of DeLuz",HPWREN,33.42836,-117.38253,943.0,60.0,0/90;90/90;180/90;270/90,hpwren:buff
+N2,"33.1106,-117.1530,3","Coronado Hills, Harmony Grove",HPWREN,33.11063,-117.15296,491.2,3.0,0/90;90/90;180/90;270/90,hpwren:ch
+N2,"33.9138,-117.7383,8","Chino Hills, north of Yorba Linda",HPWREN,33.91384,-117.73829,549.0,8.0,0/90;90/90;180/90;270/90,hpwren:chino
+N2,"32.9464,-116.6067,35",Cuyamaca Peak,HPWREN,32.94642,-116.60668,2015.0,35.0,0/90;90/90;180/90;270/90,hpwren:cp
+N2,"33.3630,-116.8362,20","High Point, Palomar Mountain",HPWREN,33.36302,-116.83622,1891.0,20.0,0/90;90/90;180/90;270/90,hpwren:hp
+N2,"32.7015,-116.7646,35","Lyons Peak, east of Jamul",HPWREN,32.70153,-116.76457,1168.1,35.0,0/90;90/90;180/90;270/90,hpwren:lp
+N2,"33.5191,-117.4810,7","Upper Talega (Marconi), just west of San Mateo Wilderness",HPWREN,33.5191,-117.48096,696.0,7.0,0/90;90/90;180/90;270/90,hpwren:marconi
+N2,"33.7653,-116.7316,10","Marion Ridge, north of Pine Cove-Idyllwild",HPWREN,33.76528,-116.73164,2033.0,10.0,0/90;90/90;180/75;180/90;240/75;270/90,hpwren:marion;hpwren:d_idlwld
+N2,"33.1889,-116.7606,20","Mesa Grande, south of Lake Henshaw",HPWREN,33.18891,-116.7606,1324.0,20.0,0/90;90/90;180/90;270/90,hpwren:mg
+N2,"32.8399,-116.4266,10","Mount Laguna Observatory, Laguna Mountains",HPWREN,32.83989,-116.42658,1882.0,10.0,0/90;90/90;180/90;270/90,hpwren:mlo
+N2,"32.8922,-116.4209,10","Monument Peak, Laguna Mountains",HPWREN,32.89225,-116.42087,1920.0,10.0,0/90;90/90;180/90;270/90;315/180,hpwren:mp
+N2,"33.3582,-116.8620,10","Palomar Observatory, Palomar Mountain",HPWREN,33.35821,-116.86202,1733.0,10.0,0/90;90/90;180/90;270/90,hpwren:mpo
+N2,"32.5948,-116.8447,35","Otay Mountain, east of Otay Mesa",HPWREN,32.5948,-116.8447,1122.0,35.0,0/90;90/90;180/90;270/90,hpwren:om
+N2,"32.7347,-116.5777,15","Los Pinos, south of Pine Valley",HPWREN,32.73467,-116.57775,1480.0,15.0,0/90;90/90;180/90;182/36;182/60;270/90,hpwren:pi
+N2,"33.0939,-117.1210,10","Rincon Del Diablo, Escondido",HPWREN,33.09388,-117.12105,300.7,10.0,0/90;90/90;180/90;270/90,hpwren:rdd
+N2,"33.6298,-116.8480,10",Red Mountain - Riverside County,HPWREN,33.62978,-116.848,1422.0,10.0,0/90;90/90;180/90;270/90,hpwren:rdmrc
+N2,"33.4963,-117.3449,10","Redondo Mesa, Murrieta - Riverside County",HPWREN,33.49631,-117.34486,884.0,10.0,0/90;90/90;180/90;270/90,hpwren:rndmsa
+N2,"33.4008,-117.1905,35","Red Mountain, Fallbrook - San Diego County",HPWREN,33.40079,-117.19047,518.0,35.0,0/90;90/90;180/90;270/90,hpwren:rm
+N2,"33.4314,-117.5974,15",San Clemente - Orange County,HPWREN,33.43143,-117.59739,283.0,15.0,0/90;90/90;180/90;270/90,hpwren:sclm
+N2,"33.6052,-117.8109,10","Signal Peak, Newport Beach - Orange County",HPWREN,33.6052,-117.81091,368.0,10.0,0/90;90/90;180/90;270/90,hpwren:signal
+N2,"33.5029,-117.6031,20","San Juan Hills, San Juan Capistrano - Orange County",HPWREN,33.50292,-117.60315,362.0,20.0,0/90;90/90;180/90;270/90,hpwren:sjh
+N2,"32.6969,-116.9361,35","San Miguel, west of Jamul",HPWREN,32.69686,-116.93612,814.6,35.0,0/90;90/90;180/90;270/90,hpwren:sm
+N2,"33.2143,-117.1876,35","San Marcos Peak, North of San Marcos",HPWREN,33.21431,-117.18761,621.0,35.0,0/90;90/90;180/90;270/90,hpwren:smarpk
+N2,"33.3786,-116.6223,4","SDSU Sky Oaks Field Station relay, east of Temecula",HPWREN,33.37862,-116.6223,1514.0,4.0,0/90;90/90;180/90;270/90,hpwren:sojr
+N2,"33.6125,-117.5486,5","Upper Bell (Starr Ranch), east of Coto De Casa - Orange County",HPWREN,33.61245,-117.54865,539.0,5.0,0/90;90/90;180/90;270/90,hpwren:starr
+N2,"33.7112,-117.5341,30",Santiago Peak - Orange County,HPWREN,33.71115,-117.5341,1761.8,30.0,0/90;90/90;180/90;270/90,hpwren:stgo
+N2,"32.8727,-117.2421,25","UCSD Theatre District LLN, La Jolla",HPWREN,32.87265,-117.24211,227.0,25.0,0/90;90/90;180/90;270/90,hpwren:tdlln
+N2,"32.5596,-117.1289,3","Tijuana Estuary, south of San Diego near border",HPWREN,32.55957,-117.12886,6.0,3.0,315/90,hpwren:tje
+N2,"33.5235,-116.4257,25",Toro Peak - Riverside County,HPWREN,33.52351,-116.42569,2682.0,25.0,0/90;90/90;180/90;270/90,hpwren:tp
+N2,"33.1383,-116.6170,20","Volcan Tract III, Volcan Mountain",HPWREN,33.13826,-116.61702,1690.0,20.0,0/90;90/90;180/90;270/90,hpwren:vo
+N2,"33.1747,-117.0044,12","Lake Wohlford Airport, northeast of Escondido",HPWREN,33.17469,-117.00441,523.0,12.0,0/90;90/90;180/90;270/90,hpwren:wlfd
+N2,"32.6472,-116.3180,35","White Star, near Boulevard",HPWREN,32.64723,-116.31798,1258.9,35.0,0/90;90/90;180/90;270/90,hpwren:ws
+N2,"32.9814,-117.1165,35","Black Mountain, Rancho Penasquitos",HPWREN,32.98143,-117.1165,509.0,35.0,0/90;90/90;180/90;270/90,hpwren:bl2
+N2,"32.8399,-117.2486,10","Mount Soledad 2 (tower), La Jolla",HPWREN,32.8399,-117.24857,242.9,10.0,0/90,hpwren:ms
+N2,"32.8845,-117.2397,30","UCSD San Diego Supercomputer Center, La Jolla",HPWREN,32.88446,-117.23974,162.8,30.0,90/90,hpwren:sdsc
+N2,"33.5366,-116.5930,5","Sagebrush Flats, near Anza - Riverside County",HPWREN,33.53656,-116.59299,1479.3,5.0,45/90,hpwren:sgbf
+N2,"33.4612,-117.1424,5","TCS10, SDSU Santa Margarita Ecological Reserve",HPWREN,33.46119,-117.14243,635.3,5.0,135/90;270/90,hpwren:smertcs10;hpwren:smertcs8
+N2,"33.4527,-117.1786,4","TCS3, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45275,-117.17862,438.3,4.0,45/90,hpwren:smertcs3
+N2,"33.4522,-117.1443,5","TCS9, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45216,-117.1443,722.0,5.0,0/90;90/90;180/90;270/90,hpwren:smertcs9
+N2,"33.0087,-116.9710,25","Mount Woodson CAL FIRE, west of Ramona",HPWREN,33.00872,-116.97101,902.0,25.0,0/90;90/90;180/90;270/90,hpwren:wc
+N2,"33.2469,-117.0789,23",Sierra Rojo,HPWREN,33.2469,-117.07891,577.2,23.16,60/180;240/180,hpwren:sr
+N2,"33.2951,-117.0459,5",McNally VCMWD,HPWREN,33.29514,-117.04591,553.9,5.0,45/180;225/180,hpwren:mcnally
+N2,"32.9407,-116.5372,3","La Cima relay, between Cuyamaca and Laguna mountains",HPWREN,32.94073,-116.53722,1484.0,3.0,135/180;315/180,hpwren:lcccr
+N2,"33.0403,-116.9117,10",RAAB,HPWREN,33.04032,-116.91175,436.9,10.0,0/60,hpwren:raab
+N3,"33.3346,-116.9194,35","Boucher Hill, on Palomar Mountain",HPWREN+ALERTCalifornia,33.33462,-116.91938,1699.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:bh;alert:bh;caloes:boucher;caloes:boucher
+N3,"33.8242,-116.7576,10","Black Mountain Lookout, San Jacinto Mountains",HPWREN+ALERTCalifornia,33.82422,-116.75763,2387.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:blkrc;alert:blkrc;caloes:blackmtnriverside;caloes:blackmtnriverside
+N3,"33.3079,-116.8550,12","Birch Hill, on Palomar Mountain",HPWREN+ALERTCalifornia,33.3079,-116.85501,1710.1,12.0,0/90;0/360;90/90;180/90;270/90;270/180,hpwren:bi;alert:bi;caloes:birch;caloes:birch
+N3,"33.1599,-116.8081,10","Big Black Mountain, northeast of Ramona",HPWREN+ALERTCalifornia,33.15992,-116.80807,1246.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:bm;alert:bm;caloes:bigblack
+N3,"33.4284,-117.3825,60","Buffalo Bump, west of DeLuz",HPWREN+ALERTCalifornia,33.42836,-117.38253,943.0,60.0,0/90;0/360;90/90;180/90;270/90,hpwren:buff;alert:buff;caloes:buffalobump;caloes:buffalobump
+N3,"33.1106,-117.1530,10","Coronado Hills, Harmony Grove",HPWREN+ALERTCalifornia,33.11063,-117.15296,498.2,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:ch;alert:ch;caloes:coronadohills;caloes:coronadohills
+N3,"33.9138,-117.7383,10","Chino Hills, north of Yorba Linda",HPWREN+ALERTCalifornia,33.91384,-117.73829,551.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:chino;alert:chino;caloes:chinohills;caloes:chinohills
+N3,"32.9464,-116.6067,35",Cuyamaca Peak,HPWREN+ALERTCalifornia,32.94642,-116.60668,2015.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:cp;alert:cp;caloes:cuyamacapeak;caloes:cuyamacapeak
+N3,"33.3630,-116.8362,20","High Point, Palomar Mountain",HPWREN+ALERTCalifornia,33.36302,-116.83622,1891.0,20.0,0/90;0/360;90/90;180/90;270/90,hpwren:hp;alert:hp;caloes:highpoint;caloes:highpoint
+N3,"32.7015,-116.7646,35","Lyons Peak, east of Jamul",HPWREN+ALERTCalifornia,32.70153,-116.76457,1168.1,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:lp;alert:lp;caloes:lyons;caloes:lyons
+N3,"33.5191,-117.4810,10","Upper Talega (Marconi), just west of San Mateo Wilderness",HPWREN+ALERTCalifornia,33.5191,-117.48096,699.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:marconi;alert:marconi;caloes:uppertalega;caloes:uppertalega
+N3,"33.7653,-116.7316,10","Marion Ridge, north of Pine Cove-Idyllwild",HPWREN+ALERTCalifornia,33.76528,-116.73164,2033.0,10.0,0/90;0/360;90/90;180/75;180/90;240/75;270/90,hpwren:marion;hpwren:d_idlwld;alert:marion;caloes:marionridge;caloes:marionridge
+N3,"33.1889,-116.7606,20","Mesa Grande, south of Lake Henshaw",HPWREN+ALERTCalifornia,33.18891,-116.7606,1324.0,20.0,0/90;0/360;90/90;180/90;270/90,hpwren:mg;alert:mg;caloes:mesagrande;caloes:mesagrande
+N3,"32.8399,-116.4266,10","Mount Laguna Observatory, Laguna Mountains",HPWREN+ALERTCalifornia,32.83989,-116.42658,1882.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:mlo;alert:mlo;caloes:lagunaobs;caloes:lagunaobs
+N3,"32.8922,-116.4209,10","Monument Peak, Laguna Mountains",HPWREN+ALERTCalifornia,32.89225,-116.42087,1920.0,10.0,0/90;0/360;90/90;180/90;270/90;315/180,hpwren:mp;alert:mp;caloes:monumentpeak;caloes:monumentpeak
+N3,"33.3582,-116.8620,10","Palomar Observatory, Palomar Mountain",HPWREN+ALERTCalifornia,33.35821,-116.86202,1733.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:mpo;alert:mpo;caloes:palomarobs;caloes:palomarobs
+N3,"32.5948,-116.8447,35","Otay Mountain, east of Otay Mesa",HPWREN+ALERTCalifornia,32.5948,-116.8447,1122.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:om;alert:om;caloes:otay;caloes:otay
+N3,"32.7347,-116.5777,15","Los Pinos, south of Pine Valley",HPWREN+ALERTCalifornia,32.73467,-116.57775,1480.0,15.0,0/90;0/360;90/90;180/90;182/36;182/60;270/90,hpwren:pi;alert:pi;caloes:lospinos;caloes:lospinos
+N3,"33.0939,-117.1210,10","Rincon Del Diablo, Escondido",HPWREN+ALERTCalifornia,33.09388,-117.12105,300.7,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:rdd;alert:rdd;caloes:rincondeldiablo;caloes:rincondeldiablo
+N3,"33.6298,-116.8480,10",Red Mountain - Riverside County,HPWREN+ALERTCalifornia,33.62978,-116.848,1422.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:rdmrc;alert:rdmrc;caloes:riversidered;caloes:riversidered
+N3,"33.4963,-117.3449,10","Redondo Mesa, Murrieta - Riverside County",HPWREN+ALERTCalifornia,33.49631,-117.34486,884.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:rndmsa;alert:rndmsa;caloes:redondomesa;caloes:redondomesa
+N3,"33.4008,-117.1905,35","Red Mountain, Fallbrook - San Diego County",HPWREN+ALERTCalifornia,33.40079,-117.19047,518.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:rm;alert:rm;caloes:redmtn;caloes:redmtn
+N3,"33.4314,-117.5974,15",San Clemente - Orange County,HPWREN+ALERTCalifornia,33.43143,-117.59739,283.0,15.0,0/90;0/360;90/90;180/90;270/90,hpwren:sclm;alert:sclm;caloes:sanclemente;caloes:sanclemente
+N3,"33.6052,-117.8109,10","Signal Peak, Newport Beach - Orange County",HPWREN+ALERTCalifornia,33.6052,-117.81091,368.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:signal;alert:signal;caloes:signalpeak;caloes:signalpeak
+N3,"33.5029,-117.6031,20","San Juan Hills, San Juan Capistrano - Orange County",HPWREN+ALERTCalifornia,33.50292,-117.60315,362.0,20.0,0/90;0/360;90/90;180/90;270/90,hpwren:sjh;alert:sjh;caloes:sanjuanhills;caloes:sanjuanhills
+N3,"32.6969,-116.9361,35","San Miguel, west of Jamul",HPWREN+ALERTCalifornia,32.69686,-116.93612,814.6,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:sm;alert:sm;caloes:sanmiguel;caloes:sanmiguel
+N3,"33.2143,-117.1876,35","San Marcos Peak, North of San Marcos",HPWREN+ALERTCalifornia,33.21431,-117.18761,621.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:smarpk;alert:smarpk;caloes:sanmarcospeak;caloes:sanmarcospeak
+N3,"33.3786,-116.6223,10","SDSU Sky Oaks Field Station relay, east of Temecula",HPWREN+ALERTCalifornia,33.37862,-116.6223,1520.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:sojr;alert:sojr;caloes:skyoaks;caloes:skyoaks
+N3,"33.6125,-117.5486,10","Upper Bell (Starr Ranch), east of Coto De Casa - Orange County",HPWREN+ALERTCalifornia,33.61245,-117.54865,544.0,10.0,0/90;0/360;90/90;180/90;270/90,hpwren:starr;alert:starr;caloes:upperbell;caloes:upperbell
+N3,"33.7112,-117.5341,30",Santiago Peak - Orange County,HPWREN+ALERTCalifornia,33.71115,-117.5341,1761.8,30.0,0/90;0/360;90/90;180/90;270/90,hpwren:stgo;alert:stgo;caloes:santiagoeast;caloes:santiagoeast;caloes:santiagopeakcaloes;caloes:santiagopeakcaloes
+N3,"32.8727,-117.2421,25","UCSD Theatre District LLN, La Jolla",HPWREN+ALERTCalifornia,32.87265,-117.24211,227.0,25.0,0/90;0/360;90/90;180/90;270/90,hpwren:tdlln;alert:tdlln;caloes:tdlln;caloes:tdlln
+N3,"32.5596,-117.1289,3","Tijuana Estuary, south of San Diego near border",HPWREN,32.55957,-117.12886,6.0,3.0,315/90,hpwren:tje
+N3,"33.5235,-116.4257,25",Toro Peak - Riverside County,HPWREN+ALERTCalifornia,33.52351,-116.42569,2682.0,25.0,0/90;0/360;90/90;180/90;270/90,hpwren:tp;alert:tp;caloes:toro;caloes:toro
+N3,"33.1383,-116.6170,20","Volcan Tract III, Volcan Mountain",HPWREN+ALERTCalifornia,33.13826,-116.61702,1690.0,20.0,0/90;0/360;90/90;180/90;270/90,hpwren:vo;alert:vo;caloes:volcantractiii;caloes:volcantractiii
+N3,"33.1747,-117.0044,12","Lake Wohlford Airport, northeast of Escondido",HPWREN+ALERTCalifornia,33.17469,-117.00441,523.0,12.0,0/90;0/360;90/90;180/90;270/90,hpwren:wlfd;alert:wlfd;caloes:lakewohlford;caloes:lakewohlford
+N3,"32.6472,-116.3180,35","White Star, near Boulevard",HPWREN+ALERTCalifornia,32.64723,-116.31798,1258.9,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:ws;alert:ws;caloes:whitestar;caloes:whitestar
+N3,"32.9814,-117.1165,35","Black Mountain, Rancho Penasquitos",HPWREN+ALERTCalifornia,32.98143,-117.1165,509.0,35.0,0/90;0/360;90/90;180/90;270/90,hpwren:bl2;alert:bl2;caloes:littleblack
+N3,"32.8399,-117.2486,10","Mount Soledad 2 (tower), La Jolla",HPWREN,32.8399,-117.24857,242.9,10.0,0/90,hpwren:ms
+N3,"32.8845,-117.2397,30","UCSD San Diego Supercomputer Center, La Jolla",HPWREN,32.88446,-117.23974,162.8,30.0,90/90,hpwren:sdsc
+N3,"33.5366,-116.5930,10","Sagebrush Flats, near Anza - Riverside County",HPWREN+ALERTCalifornia,33.53656,-116.59299,1484.3,10.0,0/360;45/90,hpwren:sgbf;alert:sgbf;caloes:sagebrushflats
+N3,"33.4612,-117.1424,5","TCS10, SDSU Santa Margarita Ecological Reserve",HPWREN,33.46119,-117.14243,635.3,5.0,135/90;270/90,hpwren:smertcs10;hpwren:smertcs8
+N3,"33.4527,-117.1786,4","TCS3, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45275,-117.17862,438.3,4.0,45/90,hpwren:smertcs3
+N3,"33.4522,-117.1443,5","TCS9, SDSU Santa Margarita Ecological Reserve",HPWREN,33.45216,-117.1443,722.0,5.0,0/90;90/90;180/90;270/90,hpwren:smertcs9
+N3,"33.0087,-116.9710,25","Mount Woodson CAL FIRE, west of Ramona",HPWREN+ALERTCalifornia,33.00872,-116.97101,902.0,25.0,0/90;0/360;90/90;180/90;270/90,hpwren:wc;alert:wc;caloes:woodson
+N3,"33.2469,-117.0789,23",Sierra Rojo,HPWREN,33.2469,-117.07891,577.2,23.16,60/180;240/180,hpwren:sr
+N3,"33.2951,-117.0459,5",McNally VCMWD,HPWREN,33.29514,-117.04591,553.9,5.0,45/180;225/180,hpwren:mcnally
+N3,"32.9407,-116.5372,3","La Cima relay, between Cuyamaca and Laguna mountains",HPWREN,32.94073,-116.53722,1484.0,3.0,135/180;315/180,hpwren:lcccr
+N3,"33.0403,-116.9117,10",RAAB,HPWREN,33.04032,-116.91175,436.9,10.0,0/60,hpwren:raab
+N3,"33.9140,-117.0010,10","Mount David, Riverside County",ALERTCalifornia,33.91397,-117.00095,893.0,10.0,0/360,alert:david;caloes:mtdavid;caloes:mtdavid
+N3,"33.8617,-117.2042,10",Perris,ALERTCalifornia,33.86167,-117.20418,479.0,10.0,0/360,alert:perris;caloes:lakeperris;caloes:lakeperris
+N3,"33.1129,-116.5831,10",Volcan South,ALERTCalifornia,33.11289,-116.58309,1646.0,10.0,0/360,alert:vs;caloes:volcansouth;caloes:volcansouth
+N3,"33.2175,-116.5023,10",Ranchita,ALERTCalifornia,33.21753,-116.50233,1318.6,10.0,0/360,alert:ranchi;caloes:ranchita;caloes:ranchita
+N3,"32.8136,-117.0323,10",Cowles Mountain,ALERTCalifornia,32.81359,-117.03233,484.4,10.0,0/360,alert:cowles;caloes:cowles
+N3,"33.5776,-117.7552,10",Laguna Hills,ALERTCalifornia,33.57758,-117.75522,255.0,10.0,0/360,alert:laghills;caloes:alisolaguna;caloes:alisolaguna
+N3,"33.2557,-116.8690,10","Pa'aq, La Jolla Reservation",ALERTCalifornia,33.25572,-116.869,935.0,10.0,0/360,alert:paaq;caloes:paaq;caloes:paaq
+N3,"33.2483,-116.8526,10",Po Muchvol - La Jolla Reservation,ALERTCalifornia,33.24829,-116.85262,1195.1,10.0,0/360,alert:pomuchvol;caloes:pomuchvol;caloes:pomuchvol
+N3,"32.7766,-117.0731,10",San Diego State University,ALERTCalifornia,32.77661,-117.07312,142.4,10.0,0/360,alert:sdsu
+N3,"33.9599,-117.2796,10",Box Springs Mtn. 1,ALERTCalifornia,33.9599,-117.2796,937.1,10.0,0/360,caloes:boxsprings;caloes:boxsprings
+N3,"33.9662,-117.2889,10",Box Springs Mtn. East 1,ALERTCalifornia,33.96624,-117.28888,913.5,10.0,0/360,caloes:boxspringseast;caloes:boxspringseast
+N3,"32.8046,-116.8770,10",Crest 1,ALERTCalifornia,32.8046,-116.877,541.5,10.0,0/360,caloes:crest;caloes:crest
+N3,"33.8578,-117.8067,10",Anaheim Deer Canyon 1,ALERTCalifornia,33.8578,-117.8067,93.9,10.0,0/360,caloes:deercanyon;caloes:deercanyon
+N3,"33.6019,-117.3439,10",Elsinore Peak 1,ALERTCalifornia,33.6019,-117.3439,1090.0,10.0,0/360,caloes:elsinore;caloes:elsinore
+N3,"33.3840,-117.2457,10",Minnesota Hill 1 (Fallbrook),ALERTCalifornia,33.38399,-117.24574,244.8,10.0,0/360,caloes:minnesotahill;caloes:minnesotahill
+N3,"33.8939,-117.7454,10",Gypsum Canyon 1,ALERTCalifornia,33.89389,-117.74543,306.9,10.0,0/360,caloes:gypsumcanyon;caloes:gypsumcanyon
+N3,"33.7256,-116.7507,10",Idyllwild 1,ALERTCalifornia,33.72563,-116.75068,1636.5,10.0,0/360,caloes:idyllwild;caloes:idyllwild
+N3,"33.7990,-117.6234,10",Pleasants North 1,ALERTCalifornia,33.799,-117.6234,1194.9,10.0,0/360,caloes:pleasantsnorth;caloes:pleasantsnorth;caloes:pleasantswest;caloes:pleasantswest
+N3,"33.5595,-117.4637,10",Rancho Carrillo 1,ALERTCalifornia,33.5595,-117.4637,773.0,10.0,0/360,caloes:ranchocarillo;caloes:ranchocarillo
+N3,"33.9893,-117.2477,10",Reche Peak 1,ALERTCalifornia,33.98934,-117.24768,948.1,10.0,0/360,caloes:rechepeak;caloes:rechepeak
+N3,"33.8499,-117.6541,10",Sierra Peak 1,ALERTCalifornia,33.8499,-117.6541,935.9,10.0,0/360,caloes:sierraorange;caloes:sierraorange
+N3,"33.8441,-117.7380,10",Weir Canyon Serrano 1,ALERTCalifornia,33.84405,-117.73804,363.4,10.0,0/360,caloes:weircanyon;caloes:weircanyon
+N3,"33.8350,-117.7425,10",Weir Canyon Eastridge 1,ALERTCalifornia,33.83497,-117.74255,359.5,10.0,0/360,caloes:weireastridge;caloes:weireastridge
+N3,"33.0832,-117.0946,10",Felicita San Diego 1,ALERTCalifornia,33.08322,-117.0946,269.9,10.0,0/360,caloes:felicita;caloes:felicita
+N3,"33.3058,-117.1539,10",Nostalgia Bonsall 1,ALERTCalifornia,33.30579,-117.15391,323.8,10.0,0/360,caloes:nostalgiabonsall;caloes:nostalgiabonsall
+N3,"33.9424,-117.7978,10",Carbon Canyon 1,ALERTCalifornia,33.94244,-117.79778,426.8,10.0,0/360,caloes:carboncanyon;caloes:carboncanyon
+N3,"33.8422,-116.8241,10",Ranger Peak 1,ALERTCalifornia,33.84217,-116.82413,1557.7,10.0,0/360,caloes:rangerpeak;caloes:rangerpeak
+N3,"33.8383,-117.7521,10",Oak Canyon 1,ALERTCalifornia,33.83828,-117.75205,269.5,10.0,0/360,caloes:oakcanyon;caloes:oakcanyon
+N3,"33.9449,-117.8219,10",Chino Hills West 1,ALERTCalifornia,33.94489,-117.82187,443.4,10.0,0/360,caloes:chinohillswest;caloes:chinohillswest
+N3,"33.8564,-117.7200,10",Gypsum Canyon South 1,ALERTCalifornia,33.85638,-117.72005,254.8,10.0,0/360,caloes:gypsumsouth;caloes:gypsumsouth
+N3,"33.8523,-117.7236,10",Weir Canyon North 1,ALERTCalifornia,33.85231,-117.72365,282.4,10.0,0/360,caloes:weircanyonnorth;caloes:weircanyonnorth
+N3,"33.5576,-117.7607,10",Top Of The World 1,ALERTCalifornia,33.55757,-117.76067,319.7,10.0,0/360,caloes:topoftheworld;caloes:topoftheworld
+N3,"33.6044,-117.7527,10",Rimel 1,ALERTCalifornia,33.60438,-117.75268,192.3,10.0,0/360,caloes:rimel;caloes:rimel
+N3,"33.1092,-117.1781,10",Double Peak 1,ALERTCalifornia,33.10922,-117.17812,501.9,10.0,0/360,caloes:doublepeak;caloes:doublepeak
+N3,"33.1053,-117.2353,10",La Costa 1,ALERTCalifornia,33.10535,-117.23533,231.0,10.0,0/360,caloes:lacosta;caloes:lacosta
+N3,"32.7758,-117.0788,10",SDSU Chapultepec 1,ALERTCalifornia,32.77585,-117.0788,144.4,10.0,0/360,caloes:sdsuchapultepec
+N3,"33.8328,-117.7853,10",Peralta Hills 1,ALERTCalifornia,33.83284,-117.78527,339.3,10.0,0/360,caloes:peraltahills;caloes:peraltahills
+N3,"33.0968,-116.9714,10",SD Safari Park East 1,ALERTCalifornia,33.09683,-116.97142,303.5,10.0,0/360,caloes:safariparkeast;caloes:safariparkeast
+N3,"33.1063,-116.9876,10",SD Safari Park West 1,ALERTCalifornia,33.1063,-116.98759,302.3,10.0,0/360,caloes:safariparkwest;caloes:safariparkwest
+N3,"33.6133,-117.7444,10",Laguna Woods 1,ALERTCalifornia,33.61329,-117.74441,136.9,10.0,0/360,caloes:lagunawoods;caloes:lagunawoods

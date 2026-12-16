@@ -1,0 +1,2 @@
+Prediction Folder,Model Name,Confidence Threshold,Precision,Recall,F1 Score,TP,FP,FN
+test:awf,y8s_640_e100_b32,0.13,0.7592592592592593,0.5324675324675324,0.6259541984732824,41,13,36

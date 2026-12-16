@@ -1,0 +1,19 @@
+objective,method,label,k,test_seen,test_locatable,test_seen_expw,test_locatable_expw,diff_vs_points_count_lo,diff_vs_points_count_hi,diff_vs_points_expw_lo,diff_vs_points_expw_hi
+locatable,area,land area (all cells equal),10,96.3,86.0,99.7,98.6,-5.7,2.6,-0.2,0.6
+locatable,points,2016-18 ignition points,10,95.8,87.5,99.5,98.4,0.0,0.0,0.0,0.0
+locatable,points_exposure,2016-18 ignition points x housing within 2 km,10,95.4,87.8,99.8,98.8,-2.5,2.9,-0.2,1.1
+locatable,likelihood,ignition likelihood surface (hgb_kde),10,96.6,89.4,99.8,98.8,-1.1,5.2,0.0,0.9
+locatable,risk,risk surface = likelihood x housing within 2 km,10,94.9,86.1,99.9,99.2,-5.8,2.0,0.1,1.8
+locatable,oracle_count,oracle: 2019-21 ignition points,10,97.2,91.8,99.8,99.1,1.2,7.9,0.2,1.5
+locatable,oracle_exposure,oracle: 2019-21 ignition points x housing within 2 km,10,94.4,86.9,99.9,99.8,-5.2,3.2,0.5,2.8
+locatable,random_mean,random sets of 10 candidates (mean of 200),10,94.0,82.8,99.6,98.5,,,,
+locatable,N1,N1 only (k = 0),0,92.0,78.8,99.3,97.9,,,,
+seen,area,land area (all cells equal),10,97.6,88.5,99.7,98.8,-0.7,3.1,-0.3,0.3
+seen,points,2016-18 ignition points,10,96.7,88.3,99.7,99.1,0.0,0.0,0.0,0.0
+seen,points_exposure,2016-18 ignition points x housing within 2 km,10,95.4,87.6,99.8,99.3,-2.9,0.0,-0.0,0.2
+seen,likelihood,ignition likelihood surface (hgb_kde),10,97.6,88.8,99.8,98.9,-0.7,3.0,-0.2,0.3
+seen,risk,risk surface = likelihood x housing within 2 km,10,97.8,88.6,100.0,99.4,-0.3,3.1,0.0,0.5
+seen,oracle_count,oracle: 2019-21 ignition points,10,98.7,88.4,100.0,98.7,0.4,4.2,0.1,0.5
+seen,oracle_exposure,oracle: 2019-21 ignition points x housing within 2 km,10,98.3,87.0,100.0,99.1,0.1,3.6,0.1,0.5
+seen,random_mean,random sets of 10 candidates (mean of 200),10,94.1,83.1,99.6,98.5,,,,
+seen,N1,N1 only (k = 0),0,92.0,78.8,99.3,97.9,,,,

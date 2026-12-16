@@ -1,0 +1,16 @@
+radius_km,method,test_seen,test_locatable,test_seen_expw,test_locatable_expw
+1.0,points,95.8,87.5,99.7,98.7
+1.0,likelihood,96.6,89.4,99.9,99.1
+1.0,points_exposure,93.9,87.9,99.7,99.3
+1.0,risk,96.2,86.2,99.9,99.5
+1.0,oracle_exposure,94.6,87.8,99.8,99.7
+2.0,points,95.8,87.5,99.5,98.4
+2.0,likelihood,96.6,89.4,99.8,98.8
+2.0,points_exposure,95.4,87.8,99.8,98.8
+2.0,risk,94.9,86.1,99.9,99.2
+2.0,oracle_exposure,94.4,86.9,99.9,99.8
+5.0,points,95.8,87.5,99.1,97.5
+5.0,likelihood,96.6,89.4,99.7,98.3
+5.0,points_exposure,95.2,88.3,99.5,98.4
+5.0,risk,94.5,87.5,99.8,99.4
+5.0,oracle_exposure,94.4,87.8,99.8,99.5

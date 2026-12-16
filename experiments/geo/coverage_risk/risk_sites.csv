@@ -1,0 +1,141 @@
+method,objective,rank,key,src,name,lat,lon
+area,locatable,1,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853
+area,locatable,2,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662
+area,locatable,3,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+area,locatable,4,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377
+area,locatable,5,"32.8922,-116.4209,10:360",tower:HPWREN,"Monument Peak, Laguna Mountains",32.89225,-116.42087
+area,locatable,6,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+area,locatable,7,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+area,locatable,8,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+area,locatable,9,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892
+area,locatable,10,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428
+points,locatable,1,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+points,locatable,2,"33.1850,-116.5543,10:360",summit,summit 1414 m,33.18498,-116.5543
+points,locatable,3,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+points,locatable,4,"33.2029,-117.0658,10:360",summit,summit 642 m,33.20286,-117.06585
+points,locatable,5,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+points,locatable,6,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+points,locatable,7,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892
+points,locatable,8,"33.3947,-116.6058,10:360",summit,summit 1875 m,33.39466,-116.6058
+points,locatable,9,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331
+points,locatable,10,"32.6838,-116.4801,10:360",summit,summit 1198 m,32.68381,-116.48014
+points_exposure,locatable,1,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+points_exposure,locatable,2,"33.2700,-116.9079,10:360",summit,summit 976 m,33.27004,-116.90792
+points_exposure,locatable,3,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293
+points_exposure,locatable,4,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+points_exposure,locatable,5,"33.1850,-116.5543,10:360",summit,summit 1414 m,33.18498,-116.5543
+points_exposure,locatable,6,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253
+points_exposure,locatable,7,"33.3188,-117.4064,10:360",summit,summit 329 m,33.31881,-117.40643
+points_exposure,locatable,8,"33.3443,-117.0967,10:360",summit,summit 548 m,33.34427,-117.09675
+points_exposure,locatable,9,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+points_exposure,locatable,10,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+likelihood,locatable,1,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+likelihood,locatable,2,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+likelihood,locatable,3,"32.6768,-116.5440,10:360",summit,summit 1193 m,32.67676,-116.544
+likelihood,locatable,4,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+likelihood,locatable,5,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892
+likelihood,locatable,6,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945
+likelihood,locatable,7,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+likelihood,locatable,8,"33.2337,-116.9031,10:360",summit,summit 1177 m,33.23374,-116.90311
+likelihood,locatable,9,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+likelihood,locatable,10,"32.7938,-116.3627,10:360",summit,summit 1769 m,32.7938,-116.36272
+risk,locatable,1,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812
+risk,locatable,2,"33.2700,-116.9079,10:360",summit,summit 976 m,33.27004,-116.90792
+risk,locatable,3,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+risk,locatable,4,"32.8436,-116.5742,10:360",summit,summit 1479 m,32.84364,-116.57421
+risk,locatable,5,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293
+risk,locatable,6,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+risk,locatable,7,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+risk,locatable,8,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662
+risk,locatable,9,"33.2029,-117.0658,10:360",summit,summit 642 m,33.20286,-117.06585
+risk,locatable,10,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525
+oracle_count,locatable,1,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+oracle_count,locatable,2,"33.3085,-116.8454,10:360",summit,summit 1736 m,33.30851,-116.84544
+oracle_count,locatable,3,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+oracle_count,locatable,4,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+oracle_count,locatable,5,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+oracle_count,locatable,6,"33.2337,-116.9031,10:360",summit,summit 1177 m,33.23374,-116.90311
+oracle_count,locatable,7,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+oracle_count,locatable,8,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428
+oracle_count,locatable,9,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892
+oracle_count,locatable,10,"33.1964,-117.1057,10:360",summit,summit 530 m,33.19636,-117.10567
+oracle_exposure,locatable,1,"33.1091,-117.1558,10:360",summit,summit 522 m,33.10913,-117.1558
+oracle_exposure,locatable,2,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253
+oracle_exposure,locatable,3,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525
+oracle_exposure,locatable,4,"33.2576,-116.2336,10:360",summit,summit 390 m,33.25758,-116.23363
+oracle_exposure,locatable,5,"32.8436,-116.5742,10:360",summit,summit 1479 m,32.84364,-116.57421
+oracle_exposure,locatable,6,"33.2700,-116.9079,10:360",summit,summit 976 m,33.27004,-116.90792
+oracle_exposure,locatable,7,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+oracle_exposure,locatable,8,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451
+oracle_exposure,locatable,9,"32.7542,-116.8056,10:360",summit,summit 844 m,32.75424,-116.80561
+oracle_exposure,locatable,10,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+area,seen,1,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+area,seen,2,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853
+area,seen,3,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428
+area,seen,4,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+area,seen,5,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+area,seen,6,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945
+area,seen,7,"33.0149,-116.1238,10:360",summit,summit 515 m,33.01485,-116.12377
+area,seen,8,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+area,seen,9,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003
+area,seen,10,"32.7938,-116.3627,10:360",summit,summit 1769 m,32.7938,-116.36272
+points,seen,1,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+points,seen,2,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003
+points,seen,3,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331
+points,seen,4,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+points,seen,5,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253
+points,seen,6,"32.5689,-117.0109,10:360",summit,summit 170 m,32.56895,-117.01092
+points,seen,7,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853
+points,seen,8,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+points,seen,9,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+points,seen,10,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812
+points_exposure,seen,1,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+points_exposure,seen,2,"32.8128,-117.0322,10:360",summit,summit 478 m,32.81276,-117.0322
+points_exposure,seen,3,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253
+points_exposure,seen,4,"33.3443,-117.0967,10:360",summit,summit 548 m,33.34427,-117.09675
+points_exposure,seen,5,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003
+points_exposure,seen,6,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812
+points_exposure,seen,7,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+points_exposure,seen,8,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+points_exposure,seen,9,"32.6838,-116.4801,10:360",summit,summit 1198 m,32.68381,-116.48014
+points_exposure,seen,10,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853
+likelihood,seen,1,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+likelihood,seen,2,"32.7938,-116.3627,10:360",summit,summit 1769 m,32.7938,-116.36272
+likelihood,seen,3,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+likelihood,seen,4,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+likelihood,seen,5,"33.3882,-116.2185,10:360",summit,summit 1755 m,33.38816,-116.21853
+likelihood,seen,6,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+likelihood,seen,7,"32.6838,-116.4801,10:360",summit,summit 1198 m,32.68381,-116.48014
+likelihood,seen,8,"33.3150,-116.5797,10:360",summit,summit 1984 m,33.31501,-116.5797
+likelihood,seen,9,"32.6979,-116.1643,10:360",summit,summit 1363 m,32.6979,-116.16428
+likelihood,seen,10,"32.9146,-116.8200,10:360",summit,summit 1109 m,32.91462,-116.82003
+risk,seen,1,"33.4284,-117.3825,60:360",tower:HPWREN,"Buffalo Bump, west of DeLuz",33.42836,-117.38253
+risk,seen,2,"32.8610,-116.7260,10:360",summit,summit 1269 m,32.86098,-116.72596
+risk,seen,3,"33.0289,-116.3167,10:360",summit,summit 1627 m,33.02894,-116.31672
+risk,seen,4,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+risk,seen,5,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+risk,seen,6,"33.1091,-117.1558,10:360",summit,summit 522 m,33.10913,-117.1558
+risk,seen,7,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945
+risk,seen,8,"33.3399,-117.0452,10:360",summit,summit 642 m,33.33994,-117.04525
+risk,seen,9,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+risk,seen,10,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+oracle_count,seen,1,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+oracle_count,seen,2,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+oracle_count,seen,3,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+oracle_count,seen,4,"33.2565,-116.4966,10:360",summit,summit 1863 m,33.2565,-116.49662
+oracle_count,seen,5,"33.0512,-116.4795,10:360",summit,summit 1706 m,33.05115,-116.47945
+oracle_count,seen,6,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+oracle_count,seen,7,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451
+oracle_count,seen,8,"32.6562,-116.1354,10:360",summit,summit 1242 m,32.65618,-116.13544
+oracle_count,seen,9,"33.0636,-116.2089,10:360",summit,summit 1081 m,33.06362,-116.20892
+oracle_count,seen,10,"32.6253,-116.5433,10:360",summit,summit 1156 m,32.62529,-116.54331
+oracle_exposure,seen,1,"33.2143,-117.1876,35:360",tower:HPWREN,"San Marcos Peak, North of San Marcos",33.21431,-117.18761
+oracle_exposure,seen,2,"32.8409,-116.8386,10:360",summit,summit 679 m,32.84093,-116.83857
+oracle_exposure,seen,3,"32.7017,-116.2275,10:360",summit,summit 1409 m,32.70169,-116.22746
+oracle_exposure,seen,4,"33.3221,-117.1345,10:360",summit,summit 447 m,33.32206,-117.13451
+oracle_exposure,seen,5,"32.5798,-116.6889,10:360",summit,summit 1176 m,32.57978,-116.68888
+oracle_exposure,seen,6,"33.1649,-116.6202,10:360",summit,summit 1739 m,33.16493,-116.62022
+oracle_exposure,seen,7,"32.8136,-117.0323,10:360",tower:ALERTCalifornia,Cowles Mountain,32.81359,-117.03233
+oracle_exposure,seen,8,"33.4109,-117.1029,10:360",summit,summit 666 m,33.41091,-117.10293
+oracle_exposure,seen,9,"33.1092,-117.1781,10:360",tower:ALERTCalifornia,Double Peak 1,33.10922,-117.17812
+oracle_exposure,seen,10,"33.1774,-116.4334,10:360",summit,summit 1392 m,33.1774,-116.43345
