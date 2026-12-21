@@ -1,6 +1,4 @@
-# Python 3.13 environment used for all analyses (Windows 11, NVIDIA RTX 5050, CUDA 13.0).
-# PyTorch comes from the CUDA 13.0 wheel index; for another CUDA version or CPU only,
-# install the matching torch/torchvision build first, then the rest.
+# Python 3.13, CUDA 13.0. For another CUDA version or CPU, install torch/torchvision first.
 --extra-index-url https://download.pytorch.org/whl/cu130
 torch==2.14.1+cu130
 torchvision==0.29.1+cu130
@@ -12,5 +10,4 @@ scikit-learn==1.9.1
 matplotlib==3.11.2
 pillow==13.0.0
 opencv-python==5.1.0.95
-# time-zone database for zoneinfo (needed on Windows)
 tzdata==2026.6

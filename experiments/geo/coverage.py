@@ -632,10 +632,10 @@ def main():
     (tab_out / "tab_coverage.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     hd = {(r["objective"], r["k"]): r for r in hold}
-    lines = ["# Step 5g: camera coverage and placement (San Diego County)", "",
+    lines = ["# Camera coverage and placement (San Diego County)", "",
              f"Run {datetime.now():%Y-%m-%d %H:%M}; {time.time() - t0:.0f} s. Parameters: `coverage_params.json`.", "",
              "## Calibration on the filmed fires", "",
-             f"{len(pairs)} camera–fire pairs ({len({p['fire_id'] for p in pairs})} WFIGS-matched fires, Step 5b). "
+             f"{len(pairs)} camera–fire pairs ({len({p['fire_id'] for p in pairs})} WFIGS-matched fires). "
              f"Camera–origin distance: median {np.median(dist):.1f} km, 95th pct {np.percentile(dist, 95):.1f}, "
              f"max {dist.max():.1f} → **R = {R:g} km**. Origin inside a camera's field of view: "
              f"{np.mean([p['in_fov'] for p in pairs]):.2f}.", "",

@@ -1,10 +1,10 @@
-# Step 5g: camera coverage and placement (San Diego County)
+# Camera coverage and placement (San Diego County)
 
 Run 2026-12-11 16:20; 394 s. Parameters: `coverage_params.json`.
 
 ## Calibration on the filmed fires
 
-131 camera–fire pairs (58 WFIGS-matched fires, Step 5b). Camera–origin distance: median 19.6 km, 95th pct 36.3, max 64.0 → **R = 40 km**. Origin inside a camera's field of view: 0.98.
+131 camera–fire pairs (58 WFIGS-matched fires). Camera–origin distance: median 19.6 km, 95th pct 36.3, max 64.0 → **R = 40 km**. Origin inside a camera's field of view: 0.98.
 
 Share of camera–fire pairs in line of sight (point = the reported origin; 1 km disc = any point within 1 km); null = the same distance from the same camera at 11 other bearings; [95% CI of filmed − null, cluster bootstrap over fires].
 

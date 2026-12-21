@@ -1,4 +1,4 @@
-# Step 3c: transfer to new camera views and locations (`y8s_640_e50_b32`, τ 0.06)
+# Transfer to new camera views and locations (`y8s_640_e50_b32`, τ 0.06)
 
 Definitions: see the docstring of `experiments/site_transfer.py` (tol ±30°, locations ≤ 1 km; CIs only with ≥ 5 locations per group). Test TP/FP/FN = 352/135/135 (repo function agrees).
 

@@ -306,7 +306,7 @@ def main():
                        f"{rw['R']:.3f} | {f1_txt(rw)} | {rw['tp']}/{rw['fp']}/{rw['fn']} | {d_txt(rw)} | {km_txt(rw)} |")
         return out
 
-    lines = [f"# Step 3c: transfer to new camera views and locations (`{run}`, τ {tau})\n",
+    lines = [f"# Transfer to new camera views and locations (`{run}`, τ {tau})\n",
              f"Definitions: see the docstring of `experiments/site_transfer.py` (tol ±{a.tol:g}°, locations ≤ "
              f"{a.loc_km:g} km; CIs only with ≥ {a.min_loc} locations per group). Test TP/FP/FN = "
              f"{t_all[0]}/{t_all[1]}/{t_all[2]} (repo function agrees).\n",
