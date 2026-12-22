@@ -1,10 +1,10 @@
 {
   "title": "smoke-to-coordinates: code and results for \"From smoke to coordinates: a spatially explicit evaluation of camera-based wildfire detection\"",
   "upload_type": "software",
-  "description": "<p>Code, summary results and model card for the paper <em>From smoke to coordinates: a spatially explicit evaluation of camera-based wildfire detection</em> (Hussain &amp; Khan, manuscript submitted to <em>Computers, Environment and Urban Systems</em>).</p><p>The scripts train a YOLOv8s smoke detector on the PyroNear2025 benchmark, turn its detections on HPWREN cameras into fire locations by triangulation, compare them with NASA FIRMS satellite hotspots, and study camera coverage and siting in San Diego County.</p><p>The trained model weights (13 files with SHA-256 checksums) are attached to GitHub release v1.0.0: https://github.com/HafizMHussain/smoke-to-coordinates/releases/tag/v1.0.0</p>",
+  "description": "<p>Code, summary results and model card for the paper <em>From smoke to coordinates: a spatially explicit evaluation of camera-based wildfire detection</em> (Zaka &amp; Khan, manuscript submitted to <em>Computers, Environment and Urban Systems</em>).</p><p>The scripts train a YOLOv8s smoke detector on the PyroNear2025 benchmark, turn its detections on HPWREN cameras into fire locations by triangulation, compare them with NASA FIRMS satellite hotspots, and study camera coverage and siting in San Diego County.</p><p>The trained model weights (13 files with SHA-256 checksums) are attached to GitHub release v1.0.0: https://github.com/HafizMHussain/smoke-to-coordinates/releases/tag/v1.0.0</p>",
   "creators": [
     {
-      "name": "Hussain, Hafiz Muhammad",
+      "name": "Zaka, Hafiz Muhammad Hussain",
       "affiliation": "Tech EW, National Disaster Management Authority (NDMA), Islamabad, Pakistan"
     },
     {
