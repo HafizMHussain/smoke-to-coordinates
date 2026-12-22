@@ -1,5 +1,7 @@
 # From smoke to coordinates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25514748.svg)](https://doi.org/10.5281/zenodo.25514748)
+
 Code, results and trained models for the paper *From smoke to coordinates: a spatially explicit evaluation of camera-based wildfire detection* (Hussain & Khan, manuscript for *Computers, Environment and Urban Systems*).
 
 We train a YOLOv8s smoke detector on the PyroNear2025 benchmark, turn its detections on HPWREN cameras into fire locations by triangulation, compare them with NASA FIRMS satellite hotspots, and study camera coverage and siting in San Diego County.
