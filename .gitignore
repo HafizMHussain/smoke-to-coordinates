@@ -6,6 +6,7 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/.zenodo.json
 !/README.md
 !/LICENSE
 !/requirements.txt
